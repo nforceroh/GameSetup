@@ -9704,7 +9704,7 @@
         </device>
     </devices>
     <virtual-devices>
-        <joystick id="1" axes="X Y Z Rx Ry Rz Sl0 Sl1" buttons="95" hats="4" hat-type="continuous"/>
+        <joystick id="1" axes="X Y Z Rx Ry Rz Sl0 Sl1" buttons="95" hats="4" hat-type="continuous" name="Gobloon VKBsim Gladiator NXT L"/>
         <joystick id="2" axes="X Y Z Rx Ry Rz Sl0 Sl1" buttons="95" hats="4" hat-type="continuous" name="Gobloon VKBsim Gladiator NXT R"/>
     </virtual-devices>
     <game-bindings>
@@ -9865,8 +9865,6 @@
             <bind action="zero_gravity_eva/eva_boost" output="vjoy:1:button:1"/>
             <bind action="zero_gravity_eva/eva_brake" output="vjoy:1:button:27"/>
             <bind action="zero_gravity_eva/eva_roll" output="vjoy:2:axis:z"/>
-            <bind action="zero_gravity_eva/eva_strafe_lateral" output="vjoy:1:axis:x"/>
-            <bind action="zero_gravity_eva/eva_strafe_longitudinal" output="vjoy:1:axis:y"/>
             <bind action="zero_gravity_eva/eva_strafe_vertical" output="vjoy:1:axis:z"/>
             <bind action="zero_gravity_eva/eva_toggle_headlook_mode" output="vjoy:1:button:10"/>
             <bind action="zero_gravity_eva/eva_view_pitch" output="vjoy:2:axis:y"/>
@@ -9914,11 +9912,11 @@
             <bind action="seat_general/v_set_refuel_mode" output="vjoy:1:button:90"/>
             <bind action="seat_general/v_set_salvage_mode" output="vjoy:1:button:90"/>
             <bind action="seat_general/v_set_scan_mode" output="vjoy:1:button:89"/>
-            <bind action="spaceship_movement/v_strafe_lateral" output="vjoy:1:axis:rx"/>
             <bind action="player/gp_movey" output="vjoy:1:axis:ry"/>
             <bind action="player/crouch" output="vjoy:1:button:27"/>
             <bind action="player/jump" output="vjoy:1:button:26"/>
             <bind action="player/gp_movex" output="vjoy:1:axis:rx"/>
+            <bind action="player/thirdperson" output="vjoy:1:button:6"/>
         </game>
     </game-bindings>
 </profile>
