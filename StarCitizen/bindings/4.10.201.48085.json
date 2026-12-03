@@ -1,0 +1,6719 @@
+{
+  "game": "Star Citizen",
+  "version": "4.10.201.48085",
+  "branch": "sc-alpha-4.10.0",
+  "generated": "2026-12-03",
+  "actions": [
+    {
+      "id": "seat_general/v_emergency_exit",
+      "category": "Vehicles - Seats and Operator Modes",
+      "name": "Emergency Exit Seat",
+      "kind": "button",
+      "default": [
+        "kb1_u+lshift"
+      ],
+      "invert": null
+    },
+    {
+      "id": "seat_general/v_eject",
+      "category": "Vehicles - Seats and Operator Modes",
+      "name": "Eject",
+      "kind": "button",
+      "default": [
+        "kb1_ralt+y"
+      ],
+      "invert": null
+    },
+    {
+      "id": "seat_general/v_view_look_behind",
+      "category": "Vehicles - Seats and Operator Modes",
+      "name": "Look behind",
+      "kind": "button",
+      "default": [
+        "kb1_comma"
+      ],
+      "invert": null
+    },
+    {
+      "id": "seat_general/v_toggle_mining_mode",
+      "category": "Vehicles - Seats and Operator Modes",
+      "name": "Toggle Mining Operator Mode",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "seat_general/v_toggle_salvage_mode",
+      "category": "Vehicles - Seats and Operator Modes",
+      "name": "Toggle Salvage Operator Mode",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "seat_general/v_cycle_industrial_mode",
+      "category": "Vehicles - Seats and Operator Modes",
+      "name": "Cycle Industrial Operator Modes",
+      "kind": "button",
+      "default": [
+        "kb1_m"
+      ],
+      "invert": null
+    },
+    {
+      "id": "seat_general/v_toggle_refuel_mode",
+      "category": "Vehicles - Seats and Operator Modes",
+      "name": "Toggle Refuel Operator Mode",
+      "kind": "button",
+      "default": [
+        "kb1_m"
+      ],
+      "invert": null
+    },
+    {
+      "id": "seat_general/v_toggle_scan_mode",
+      "category": "Vehicles - Seats and Operator Modes",
+      "name": "Toggle Scanning Operator Mode",
+      "kind": "button",
+      "default": [
+        "kb1_v"
+      ],
+      "invert": null
+    },
+    {
+      "id": "seat_general/v_toggle_quantum_mode",
+      "category": "Vehicles - Seats and Operator Modes",
+      "name": "Toggle Quantum Operator Mode",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "seat_general/v_toggle_missile_mode",
+      "category": "Vehicles - Seats and Operator Modes",
+      "name": "Toggle Missile Operator Mode",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "seat_general/v_toggle_guns_mode",
+      "category": "Vehicles - Seats and Operator Modes",
+      "name": "Toggle Guns Operator Mode",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "seat_general/v_toggle_flight_mode",
+      "category": "Vehicles - Seats and Operator Modes",
+      "name": "Toggle Flight Operator Mode",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "seat_general/v_set_mining_mode",
+      "category": "Vehicles - Seats and Operator Modes",
+      "name": "Set Mining Operator Mode",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "seat_general/v_set_salvage_mode",
+      "category": "Vehicles - Seats and Operator Modes",
+      "name": "Set Salvage Operator Mode",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "seat_general/v_set_refuel_mode",
+      "category": "Vehicles - Seats and Operator Modes",
+      "name": "Set Refuel Operator Mode",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "seat_general/v_set_scan_mode",
+      "category": "Vehicles - Seats and Operator Modes",
+      "name": "Set Scanning Operator Mode",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "seat_general/v_set_quantum_mode",
+      "category": "Vehicles - Seats and Operator Modes",
+      "name": "Set Quantum Operator Mode",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "seat_general/v_set_missile_mode",
+      "category": "Vehicles - Seats and Operator Modes",
+      "name": "Set Missile Operator Mode",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "seat_general/v_set_guns_mode",
+      "category": "Vehicles - Seats and Operator Modes",
+      "name": "Set Guns Operator Mode",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "seat_general/v_set_flight_mode",
+      "category": "Vehicles - Seats and Operator Modes",
+      "name": "Set Flight Operator Mode",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "seat_general/v_enter_remote_turret_1",
+      "category": "Vehicles - Seats and Operator Modes",
+      "name": "Enter Remote Turret 1",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "seat_general/v_enter_remote_turret_2",
+      "category": "Vehicles - Seats and Operator Modes",
+      "name": "Enter Remote Turret 2",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "seat_general/v_enter_remote_turret_3",
+      "category": "Vehicles - Seats and Operator Modes",
+      "name": "Enter Remote Turret 3",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "seat_general/v_operator_mode_cycle_forward",
+      "category": "Vehicles - Seats and Operator Modes",
+      "name": "Next Operator Mode",
+      "kind": "button",
+      "default": [
+        "kb1_mouse3"
+      ],
+      "invert": null
+    },
+    {
+      "id": "seat_general/v_operator_mode_cycle_back",
+      "category": "Vehicles - Seats and Operator Modes",
+      "name": "Previous Operator Mode",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "seat_general/v_light_amplification_toggle",
+      "category": "Vehicles - Seats and Operator Modes",
+      "name": "Light Amplification Toggle",
+      "kind": "button",
+      "default": [
+        "kb1_ralt+l"
+      ],
+      "invert": null
+    },
+    {
+      "id": "seat_general/v_light_amplification_on",
+      "category": "Vehicles - Seats and Operator Modes",
+      "name": "Light Amplification On",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "seat_general/v_light_amplification_off",
+      "category": "Vehicles - Seats and Operator Modes",
+      "name": "Light Amplification Off",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_general/v_self_destruct",
+      "category": "Vehicles - Cockpit",
+      "name": "Self Destruct",
+      "kind": "button",
+      "default": [
+        "kb1_backspace"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_general/v_cooler_throttle_up",
+      "category": "Vehicles - Cockpit",
+      "name": "Increase Cooler Rate",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_general/v_cooler_throttle_down",
+      "category": "Vehicles - Cockpit",
+      "name": "Decrease Cooler Rate",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_general/v_flightready",
+      "category": "Vehicles - Cockpit",
+      "name": "Flight / Systems Ready",
+      "kind": "button",
+      "default": [
+        "kb1_ralt+r"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_general/v_toggle_all_doors",
+      "category": "Vehicles - Cockpit",
+      "name": "Open/Close Doors (Toggle)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_general/v_open_all_doors",
+      "category": "Vehicles - Cockpit",
+      "name": "Open All Doors",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_general/v_close_all_doors",
+      "category": "Vehicles - Cockpit",
+      "name": "Close All Doors",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_general/v_toggle_all_doorlocks",
+      "category": "Vehicles - Cockpit",
+      "name": "Lock/Unlock Doors (Toggle)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_general/v_lock_all_doors",
+      "category": "Vehicles - Cockpit",
+      "name": "Lock All Doors",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_general/v_unlock_all_doors",
+      "category": "Vehicles - Cockpit",
+      "name": "Unlock All Doors",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_general/v_toggle_all_portlocks",
+      "category": "Vehicles - Cockpit",
+      "name": "Port Lock Toggle All",
+      "kind": "button",
+      "default": [
+        "kb1_ralt+K"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_general/v_lock_all_ports",
+      "category": "Vehicles - Cockpit",
+      "name": "Port Lock All",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_general/v_unlock_all_ports",
+      "category": "Vehicles - Cockpit",
+      "name": "Port Unlock All",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_interact_cycle_forwards_short",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Cycle Page - Forwards (Short Press)",
+      "kind": "button",
+      "default": [
+        "kb1_lalt+e"
+      ],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_interact_cycle_forwards_long",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Cycle Page - Forwards (Long Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_interact_cycle_backwards_short",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Cycle Page - Backwards (Short Press)",
+      "kind": "button",
+      "default": [
+        "kb1_lalt+q"
+      ],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_interact_cycle_backwards_long",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Cycle Page - Backwards (Long Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_movement_up_short",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Movement - Up (Short Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_movement_up_long",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Movement - Up (Long Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_movement_down_short",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Movement - Down (Short Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_movement_down_long",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Movement - Down (Long Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_movement_left_short",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Movement - Left (Short Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_movement_left_long",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Movement - Left (Long Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_movement_right_short",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Movement - Right (Short Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_movement_right_long",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Movement - Right (Long Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_soft_select_mfd_primary_short",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Select - Primary (Short Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_soft_select_mfd_primary_long",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Select - Primary (Long Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_soft_select_cast_left_short",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Select - Left Cast (Short Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_soft_select_cast_left_long",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Select - Left Cast (Long Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_soft_select_cast_right_short",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Select - Right Cast (Short Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_soft_select_cast_right_long",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Select - Right Cast (Long Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_soft_select_mfd_1_short",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Select - MFD 1 (Short Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_soft_select_mfd_1_long",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Select - MFD 1 (Long Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_soft_select_mfd_2_short",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Select - MFD 2 (Short Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_soft_select_mfd_2_long",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Select - MFD 2 (Long Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_soft_select_mfd_3_short",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Select - MFD 3 (Short Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_soft_select_mfd_3_long",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Select - MFD 3 (Long Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_soft_select_mfd_4_short",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Select - MFD 4 (Short Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_soft_select_mfd_4_long",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Select - MFD 4 (Long Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_soft_select_mfd_5_short",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Select - MFD 5 (Short Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_soft_select_mfd_5_long",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Select - MFD 5 (Long Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_soft_select_mfd_6_short",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Select - MFD 6 (Short Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_soft_select_mfd_6_long",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Select - MFD 6 (Long Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_soft_select_mfd_7_short",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Select - MFD 7 (Short Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_soft_select_mfd_7_long",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Select - MFD 7 (Long Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_soft_select_mfd_8_short",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Select - MFD 8 (Short Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_soft_select_mfd_8_long",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Select - MFD 8 (Long Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_soft_select_mfd_9_short",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Select - MFD 9 (Short Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_soft_select_mfd_9_long",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Select - MFD 9 (Long Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_soft_select_mfd_10_short",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Select - MFD 10 (Short Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_soft_select_mfd_10_long",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Select - MDF 10 (Long Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_quick_action_repair_all",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Quick Action - Self Repair All",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_select_view_self_status_short",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Set Page - Self Status (Short Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_select_view_self_status_long",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Set Page - Self Status (Long Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_select_view_target_status_short",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Set Page - Target Status (Short Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_select_view_target_status_long",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Set Page - Target Status (Long Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_select_view_scanning_short",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Set Page - Scanning (Short Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_select_view_scanning_long",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Set Page - Scanning (Long Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_select_view_configuration_short",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Set Page - Vehicle Configuration (Short Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_select_view_configuration_long",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Set Page - Vehicle Configuration (Long Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_select_view_comms_short",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Set Page - Communications (Short Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_select_view_comms_long",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Set Page - Communications (Long Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_select_view_ifcs_short",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Set Page - IFCS (Short Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_select_view_ifcs_long",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Set Page - IFCS (Long Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_select_view_diagnostics_short",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Set Page - Diagnostics (Short Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_select_view_diagnostics_long",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Set Page - Diagnostics (Long Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_select_view_resource_network_short",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Set Page - Resource Network (Short Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_mfd/v_mfd_select_view_resource_network_long",
+      "category": "Vehicles - Multi Function Displays (MFDs)",
+      "name": "MFD - Set Page - Resource Network (Long Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_view/v_view_yaw_left",
+      "category": "Vehicles - View",
+      "name": "Look left",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_view/v_view_yaw_right",
+      "category": "Vehicles - View",
+      "name": "Look right",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_view/v_view_yaw",
+      "category": "Vehicles - View",
+      "name": "Look left / right",
+      "kind": "axis",
+      "default": [
+        "js1_x"
+      ],
+      "invert": "flight_view_yaw"
+    },
+    {
+      "id": "spaceship_view/v_view_pitch_up",
+      "category": "Vehicles - View",
+      "name": "Look up",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_view/v_view_pitch_down",
+      "category": "Vehicles - View",
+      "name": "Look down",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_view/v_view_pitch",
+      "category": "Vehicles - View",
+      "name": "Look up / down",
+      "kind": "axis",
+      "default": [
+        "js1_y"
+      ],
+      "invert": "flight_view_pitch"
+    },
+    {
+      "id": "spaceship_view/v_view_cycle_fwd",
+      "category": "Vehicles - View",
+      "name": "Cycle camera view",
+      "kind": "button",
+      "default": [
+        "kb1_f4"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_view/v_view_mode",
+      "category": "Vehicles - View",
+      "name": "Cycle camera orbit mode",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_view/v_view_zoom_in",
+      "category": "Vehicles - View",
+      "name": "Zoom in (3rd person view)",
+      "kind": "button",
+      "default": [
+        "mo1_mwheel_up"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_view/v_view_zoom_out",
+      "category": "Vehicles - View",
+      "name": "Zoom out (3rd person view)",
+      "kind": "button",
+      "default": [
+        "mo1_mwheel_down"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_view/v_view_freelook_mode",
+      "category": "Vehicles - View",
+      "name": "Freelook (Hold)",
+      "kind": "button",
+      "default": [
+        "kb1_z"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_view/v_view_dynamic_zoom_rel",
+      "category": "Vehicles - View",
+      "name": "Dynamic Zoom In and Out (rel.)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_view/v_view_dynamic_zoom_rel_in",
+      "category": "Vehicles - View",
+      "name": "Dynamic Zoom In (rel.)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_view/v_view_dynamic_zoom_rel_out",
+      "category": "Vehicles - View",
+      "name": "Dynamic Zoom Out (rel.)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_view/v_view_dynamic_zoom_abs",
+      "category": "Vehicles - View",
+      "name": "Dynamic Zoom In and Out (abs.)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_view/v_view_dynamic_zoom_abs_toggle",
+      "category": "Vehicles - View",
+      "name": "Dynamic Zoom Toggle (abs.)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_view/v_ads_hold",
+      "category": "Vehicles - View",
+      "name": "Precision Targeting - Hold",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_view/v_ads_toggle",
+      "category": "Vehicles - View",
+      "name": "Precision Targeting - Toggle On / Off",
+      "kind": "button",
+      "default": [
+        "kb1_mouse2"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_view/v_ads_stable_max_zoom_hold",
+      "category": "Vehicles - View",
+      "name": "Precision Targeting - Maximum Zoom (hold)",
+      "kind": "button",
+      "default": [
+        "kb1_mouse2"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_view/v_ads_cycle_tracking",
+      "category": "Vehicles - View",
+      "name": "Precision Targeting - Toggle Camera Tracking",
+      "kind": "button",
+      "default": [
+        "kb1_ralt+mouse2"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_pitch_up",
+      "category": "Flight - Movement",
+      "name": "Pitch up",
+      "kind": "button",
+      "default": [
+        "kb1_down"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_pitch_down",
+      "category": "Flight - Movement",
+      "name": "Pitch down",
+      "kind": "button",
+      "default": [
+        "kb1_up"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_pitch",
+      "category": "Flight - Movement",
+      "name": "Pitch",
+      "kind": "axis",
+      "default": [
+        "js1_y"
+      ],
+      "invert": "flight_move_pitch"
+    },
+    {
+      "id": "spaceship_movement/v_yaw_left",
+      "category": "Flight - Movement",
+      "name": "Yaw left",
+      "kind": "button",
+      "default": [
+        "kb1_left"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_yaw_right",
+      "category": "Flight - Movement",
+      "name": "Yaw right",
+      "kind": "button",
+      "default": [
+        "kb1_right"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_yaw",
+      "category": "Flight - Movement",
+      "name": "Yaw",
+      "kind": "axis",
+      "default": [
+        "js1_x"
+      ],
+      "invert": "flight_move_yaw"
+    },
+    {
+      "id": "spaceship_movement/v_roll_left",
+      "category": "Flight - Movement",
+      "name": "Roll left",
+      "kind": "button",
+      "default": [
+        "kb1_q"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_roll_right",
+      "category": "Flight - Movement",
+      "name": "Roll right",
+      "kind": "button",
+      "default": [
+        "kb1_e"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_roll",
+      "category": "Flight - Movement",
+      "name": "Roll",
+      "kind": "axis",
+      "default": [
+        "js1_rotz"
+      ],
+      "invert": "flight_move_roll"
+    },
+    {
+      "id": "spaceship_movement/v_roll_mouse",
+      "category": "Flight - Movement",
+      "name": "Roll (mouse)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_toggle_relative_mouse_mode",
+      "category": "Flight - Movement",
+      "name": "Cycle mouse mode (VJoy / Relative)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_toggle_yaw_roll_swap",
+      "category": "Flight - Movement",
+      "name": "Swap Yaw / Roll (Toggle)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_strafe_up",
+      "category": "Flight - Movement",
+      "name": "Strafe up (abs.)",
+      "kind": "button",
+      "default": [
+        "js1_button9",
+        "kb1_space"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_strafe_down",
+      "category": "Flight - Movement",
+      "name": "Strafe down (abs.)",
+      "kind": "button",
+      "default": [
+        "js1_button10",
+        "kb1_lctrl"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_strafe_vertical",
+      "category": "Flight - Movement",
+      "name": "Strafe up / down (abs.)",
+      "kind": "axis",
+      "default": [],
+      "invert": "flight_move_strafe_vertical"
+    },
+    {
+      "id": "spaceship_movement/v_strafe_left",
+      "category": "Flight - Movement",
+      "name": "Strafe left (abs.)",
+      "kind": "button",
+      "default": [
+        "js1_hat1_left",
+        "kb1_a"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_strafe_right",
+      "category": "Flight - Movement",
+      "name": "Strafe right (abs.)",
+      "kind": "button",
+      "default": [
+        "js1_hat1_right",
+        "kb1_d"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_strafe_lateral",
+      "category": "Flight - Movement",
+      "name": "Strafe left / right (abs.)",
+      "kind": "axis",
+      "default": [],
+      "invert": "flight_move_strafe_lateral"
+    },
+    {
+      "id": "spaceship_movement/v_strafe_forward",
+      "category": "Flight - Movement",
+      "name": "Throttle - Increase",
+      "kind": "button",
+      "default": [
+        "kb1_w"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_strafe_back",
+      "category": "Flight - Movement",
+      "name": "Throttle - Decrease",
+      "kind": "button",
+      "default": [
+        "kb1_s"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_strafe_longitudinal",
+      "category": "Flight - Movement",
+      "name": "Throttle - Forward / Back",
+      "kind": "axis",
+      "default": [],
+      "invert": "flight_strafe_longitudinal"
+    },
+    {
+      "id": "spaceship_movement/v_strafe_longitudinal_invert",
+      "category": "Flight - Movement",
+      "name": "Throttle - Forward / Back Invert",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_ifcs_throttle_swap_mode",
+      "category": "Flight - Movement",
+      "name": "Throttle - Cruise Mode - Toggle",
+      "kind": "button",
+      "default": [
+        "kb1_lalt+c"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_ifcs_throttle_set_sticky",
+      "category": "Flight - Movement",
+      "name": "Throttle - Cruise Mode - Enable",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_ifcs_throttle_set_normal",
+      "category": "Flight - Movement",
+      "name": "Throttle - Cruise Mode - Disable",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_strafe_trim_set_long",
+      "category": "Flight - Movement",
+      "name": "Throttle - Trim - Set (Long Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_strafe_trim_set_short",
+      "category": "Flight - Movement",
+      "name": "Throttle - Trim - Set (Short Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_strafe_trim_set_100_long",
+      "category": "Flight - Movement",
+      "name": "Throttle - Trim - Set To 100% (Long Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_strafe_trim_set_100_short",
+      "category": "Flight - Movement",
+      "name": "Throttle - Trim - Set To 100% (Short Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_strafe_trim_set_50_long",
+      "category": "Flight - Movement",
+      "name": "Throttle - Trim - Set To 50% (Long Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_strafe_trim_set_50_short",
+      "category": "Flight - Movement",
+      "name": "Throttle - Trim - Set To 50% (Short Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_strafe_trim_reset_long",
+      "category": "Flight - Movement",
+      "name": "Throttle - Trim - Release (Long Press)",
+      "kind": "button",
+      "default": [
+        "kb1_x"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_strafe_trim_reset_short",
+      "category": "Flight - Movement",
+      "name": "Throttle - Trim - Release (Short Press)",
+      "kind": "button",
+      "default": [
+        "kb1_x"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_ifcs_vector_decoupling_toggle",
+      "category": "Flight - Movement",
+      "name": "Enable / Disable decoupled mode",
+      "kind": "button",
+      "default": [
+        "kb1_c"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_ifcs_vector_decoupling_on",
+      "category": "Flight - Movement",
+      "name": "Enable decoupled mode",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_ifcs_vector_decoupling_off",
+      "category": "Flight - Movement",
+      "name": "Disable decoupled mode",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_afterburner",
+      "category": "Flight - Movement",
+      "name": "Boost",
+      "kind": "button",
+      "default": [
+        "js1_button8",
+        "kb1_lshift"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_ifcs_speed_limiter_up",
+      "category": "Flight - Movement",
+      "name": "Speed Limiter - Increase (hold)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_ifcs_speed_limiter_down",
+      "category": "Flight - Movement",
+      "name": "Speed Limiter - Decrease (hold)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_ifcs_speed_limiter_increment",
+      "category": "Flight - Movement",
+      "name": "Speed Limiter - Step Up (tap)",
+      "kind": "button",
+      "default": [
+        "kb1_lalt+mwheel_up"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_ifcs_speed_limiter_decrement",
+      "category": "Flight - Movement",
+      "name": "Speed Limiter - Step Down (tap)",
+      "kind": "button",
+      "default": [
+        "kb1_lalt+mwheel_down"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_ifcs_speed_limiter_rel",
+      "category": "Flight - Movement",
+      "name": "Speed Limiter (rel)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_ifcs_speed_limiter_abs",
+      "category": "Flight - Movement",
+      "name": "Speed Limiter (abs)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_ifcs_speed_limiter_toggle",
+      "category": "Flight - Movement",
+      "name": "Speed Limiter - Enable / Disable",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_ifcs_speed_limiter_on",
+      "category": "Flight - Movement",
+      "name": "Speed Limiter - Enable",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_ifcs_speed_limiter_off",
+      "category": "Flight - Movement",
+      "name": "Speed Limiter - Disable",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_accel_range_up",
+      "category": "Flight - Movement",
+      "name": "Acceleration Limiter - Increase (hold)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_accel_range_down",
+      "category": "Flight - Movement",
+      "name": "Acceleration Limiter - Decrease (hold)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_accel_range_increment",
+      "category": "Flight - Movement",
+      "name": "Acceleration Limiter - Step Up (tap)",
+      "kind": "button",
+      "default": [
+        "kb1_ralt+mwheel_up"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_accel_range_decrement",
+      "category": "Flight - Movement",
+      "name": "Acceleration Limiter - Step Down (tap)",
+      "kind": "button",
+      "default": [
+        "kb1_ralt+mwheel_down"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_accel_range_rel",
+      "category": "Flight - Movement",
+      "name": "Acceleration Limiter (rel)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_accel_range_abs",
+      "category": "Flight - Movement",
+      "name": "Acceleration Limiter (abs)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_space_brake",
+      "category": "Flight - Movement",
+      "name": "Spacebrake",
+      "kind": "button",
+      "default": [
+        "kb1_x"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_lock_rotation",
+      "category": "Flight - Movement",
+      "name": "Lock Pitch / Yaw Movement (Toggle / Hold)",
+      "kind": "button",
+      "default": [
+        "kb1_rshift"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_ifcs_gsafe_on",
+      "category": "Flight - Movement",
+      "name": "G-Force safety on",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_ifcs_gsafe_off",
+      "category": "Flight - Movement",
+      "name": "G-Force safety off",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_ifcs_toggle_gforce_safety",
+      "category": "Flight - Movement",
+      "name": "G-Force Safety On/Off (Toggle / Hold)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_ifcs_toggle_esp",
+      "category": "Flight - Movement",
+      "name": "E.S.P. - Toggle On / Off (Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_ifcs_esp_hold",
+      "category": "Flight - Movement",
+      "name": "E.S.P. - Enable Temporarily (Hold)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_toggle_landing_system",
+      "category": "Flight - Movement",
+      "name": "Landing System (Toggle)",
+      "kind": "button",
+      "default": [
+        "js1_button12",
+        "kb1_n"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_deploy_landing_system",
+      "category": "Flight - Movement",
+      "name": "Landing System (Deploy)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_retract_landing_system",
+      "category": "Flight - Movement",
+      "name": "Landing System (Retract)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_vtol_toggle",
+      "category": "Flight - Movement",
+      "name": "Toggle VTOL",
+      "kind": "button",
+      "default": [
+        "kb1_k"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_vtol_on",
+      "category": "Flight - Movement",
+      "name": "Enable VTOL",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_vtol_off",
+      "category": "Flight - Movement",
+      "name": "Disable VTOL",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_transform_deploy",
+      "category": "Flight - Movement",
+      "name": "Expand Configuration",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_transform_retract",
+      "category": "Flight - Movement",
+      "name": "Retract Configuration",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_transform_cycle",
+      "category": "Flight - Movement",
+      "name": "Cycle Configuration",
+      "kind": "button",
+      "default": [
+        "kb1_lalt+k"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_autoland",
+      "category": "Flight - Movement",
+      "name": "Autoland",
+      "kind": "button",
+      "default": [
+        "js1_button12",
+        "kb1_n"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_atc_request",
+      "category": "Flight - Movement",
+      "name": "Request Landing",
+      "kind": "button",
+      "default": [
+        "kb1_lalt+n"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_atc_loading_area_request",
+      "category": "Flight - Movement",
+      "name": "Request Cargo Loading",
+      "kind": "button",
+      "default": [
+        "kb1_ralt+n"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_master_mode_cycle",
+      "category": "Flight - Movement",
+      "name": "Cycle Master Mode (Short Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_master_mode_cycle_long",
+      "category": "Flight - Movement",
+      "name": "Cycle Master Mode (Long Press)",
+      "kind": "button",
+      "default": [
+        "kb1_b"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_master_mode_set_nav",
+      "category": "Flight - Movement",
+      "name": "Set Master Mode to Nav",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_master_mode_set_scm",
+      "category": "Flight - Movement",
+      "name": "Set Master Mode to SCM",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_toggle_jump_request",
+      "category": "Flight - Movement",
+      "name": "Jump Drive - Request Jump",
+      "kind": "button",
+      "default": [
+        "mo1_mouse1"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_ifcs_gravity_compensation_toggle",
+      "category": "Flight - Movement",
+      "name": "IFCS - Gravity Compensation - Toggle",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_ifcs_gravity_compensation_on",
+      "category": "Flight - Movement",
+      "name": "IFCS - Gravity Compensation - Enable",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_ifcs_gravity_compensation_off",
+      "category": "Flight - Movement",
+      "name": "IFCS - Gravity Compensation - Disable",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_ifcs_wind_compensation_toggle",
+      "category": "Flight - Movement",
+      "name": "IFCS - Wind Compensation - Toggle",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_ifcs_wind_compensation_on",
+      "category": "Flight - Movement",
+      "name": "IFCS - Wind Compensation - Enable",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_ifcs_wind_compensation_off",
+      "category": "Flight - Movement",
+      "name": "IFCS - Wind Compensation - Disable",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_auto_precision_mode_toggle",
+      "category": "Flight - Movement",
+      "name": "Automatic Precision Mode - Toggle",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_auto_precision_mode_on",
+      "category": "Flight - Movement",
+      "name": "Automatic Precision Mode - Enable",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_auto_precision_mode_off",
+      "category": "Flight - Movement",
+      "name": "Automatic Precision Mode - Disable",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_ifcs_proximity_assist_toggle",
+      "category": "Flight - Movement",
+      "name": "IFCS - Proximity Assist - Toggle",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_ifcs_proximity_assist_on",
+      "category": "Flight - Movement",
+      "name": "IFCS - Proximity Assist - Enable",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_ifcs_proximity_assist_off",
+      "category": "Flight - Movement",
+      "name": "IFCS - Proximity Assist - Disable",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_ifcs_stability_toggle",
+      "category": "Flight - Movement",
+      "name": "IFCS - Stability - Toggle",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_ifcs_stability_on",
+      "category": "Flight - Movement",
+      "name": "IFCS - Stability - Enable",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_ifcs_stability_off",
+      "category": "Flight - Movement",
+      "name": "IFCS - Stability - Disable",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_ifcs_command_toggle",
+      "category": "Flight - Movement",
+      "name": "IFCS Command Behaviour Toggle",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_ifcs_command_on",
+      "category": "Flight - Movement",
+      "name": "IFCS Command Behaviour On",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_ifcs_command_off",
+      "category": "Flight - Movement",
+      "name": "IFCS Command Behaviour Off",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_ifcs_core_toggle",
+      "category": "Flight - Movement",
+      "name": "IFCS - Core - Toggle On / Off",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_ifcs_core_on",
+      "category": "Flight - Movement",
+      "name": "IFCS - Core - Enable",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_ifcs_core_off",
+      "category": "Flight - Movement",
+      "name": "IFCS - Core - Disable",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_ifcs_reset_gmeter_max",
+      "category": "Flight - Movement",
+      "name": "Reset Flight Accelerometer",
+      "kind": "button",
+      "default": [
+        "kb1_ralt+c"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_flight_advanced_hud_toggle",
+      "category": "Flight - Movement",
+      "name": "Advanced HUD - Toggle",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_flight_advanced_hud_on",
+      "category": "Flight - Movement",
+      "name": "Advanced HUD - Enable",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_movement/v_flight_advanced_hud_off",
+      "category": "Flight - Movement",
+      "name": "Advanced HUD - Disable",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_quantum/v_toggle_qdrive_engagement",
+      "category": "Flight - Quantum Travel",
+      "name": "Engage Quantum Drive (Hold)",
+      "kind": "button",
+      "default": [
+        "js1_button1",
+        "kb1_mouse1"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_docking/v_toggle_docking_request",
+      "category": "Flight - Docking",
+      "name": "Docking (Initiate)",
+      "kind": "button",
+      "default": [
+        "kb1_ralt+n"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_docking/v_dock_toggle_view",
+      "category": "Flight - Docking",
+      "name": "Toggle Docking Camera",
+      "kind": "button",
+      "default": [
+        "kb1_0"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_targeting/v_auto_targeting_toggle_long",
+      "category": "Vehicles - Targeting",
+      "name": "Auto Targeting - Toggle On/Off (Long Press)",
+      "kind": "button",
+      "default": [
+        "kb1_t"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_targeting/v_auto_targeting_toggle_short",
+      "category": "Vehicles - Targeting",
+      "name": "Auto Targeting - Toggle On/Off (Short Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_targeting/v_auto_targeting_enable_short",
+      "category": "Vehicles - Targeting",
+      "name": "Auto Targeting - Toggle On (Short Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_targeting/v_auto_targeting_enable_long",
+      "category": "Vehicles - Targeting",
+      "name": "Auto Targeting - Toggle On (Long Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_targeting/v_auto_targeting_disable_short",
+      "category": "Vehicles - Targeting",
+      "name": "Auto Targeting - Toggle Off (Short Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_targeting/v_auto_targeting_disable_long",
+      "category": "Vehicles - Targeting",
+      "name": "Auto Targeting - Toggle Off (Long Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_targeting/v_target_toggle_lock_index_1",
+      "category": "Vehicles - Targeting",
+      "name": "Pin Index 1 - Lock / Unlock Pinned Target",
+      "kind": "button",
+      "default": [
+        "kb1_1"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_targeting/v_target_toggle_lock_index_2",
+      "category": "Vehicles - Targeting",
+      "name": "Pin Index 2 - Lock / Unlock Pinned Target",
+      "kind": "button",
+      "default": [
+        "kb1_2"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_targeting/v_target_toggle_lock_index_3",
+      "category": "Vehicles - Targeting",
+      "name": "Pin Index 3 - Lock / Unlock Pinned Target",
+      "kind": "button",
+      "default": [
+        "kb1_3"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_targeting/v_target_toggle_pin_index_1",
+      "category": "Vehicles - Targeting",
+      "name": "Pin Index 1 - Pin / Unpin Selected Target",
+      "kind": "button",
+      "default": [
+        "kb1_lalt+1"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_targeting/v_target_toggle_pin_index_2",
+      "category": "Vehicles - Targeting",
+      "name": "Pin Index 2 - Pin / Unpin Selected Target",
+      "kind": "button",
+      "default": [
+        "kb1_lalt+2"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_targeting/v_target_toggle_pin_index_3",
+      "category": "Vehicles - Targeting",
+      "name": "Pin Index 3 - Pin / Unpin Selected Target",
+      "kind": "button",
+      "default": [
+        "kb1_lalt+3"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_targeting/v_target_toggle_pin_index_1_hold",
+      "category": "Vehicles - Targeting",
+      "name": "Pin Index 1 - Pin / Unpin Selected Target (Hold)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_targeting/v_target_toggle_pin_index_2_hold",
+      "category": "Vehicles - Targeting",
+      "name": "Pin Index 2 - Pin / Unpin Selected Target (Hold)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_targeting/v_target_toggle_pin_index_3_hold",
+      "category": "Vehicles - Targeting",
+      "name": "Pin Index 3 - Pin / Unpin Selected Target (Hold)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_targeting/v_target_pin_selected",
+      "category": "Vehicles - Targeting",
+      "name": "Pin Selected Target",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_targeting/v_target_unpin_selected",
+      "category": "Vehicles - Targeting",
+      "name": "Unpin Selected Target",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_targeting/v_target_pin_selected_hold",
+      "category": "Vehicles - Targeting",
+      "name": "Pin Selected Target (Hold)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_targeting/v_target_unpin_selected_hold",
+      "category": "Vehicles - Targeting",
+      "name": "Unpin Selected Target (Hold)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_targeting/v_target_remove_all_pins",
+      "category": "Vehicles - Targeting",
+      "name": "Remove All Pinned Targets",
+      "kind": "button",
+      "default": [
+        "kb1_0"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_targeting/v_target_lock_selected",
+      "category": "Vehicles - Targeting",
+      "name": "Lock Selected Target",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_targeting/v_target_unlock",
+      "category": "Vehicles - Targeting",
+      "name": "Unlock Current Target",
+      "kind": "button",
+      "default": [
+        "kb1_lalt+t"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_targeting/v_look_ahead_enable",
+      "category": "Vehicles - Targeting",
+      "name": "Enable / Disable Look Ahead",
+      "kind": "button",
+      "default": [
+        "kb1_lalt+l"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_targeting/v_look_ahead_start_target_tracking",
+      "category": "Vehicles - Targeting",
+      "name": "Enable / Disable Target Padlock (Toggle, Hold)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_targeting/v_target_tracking_auto_zoom",
+      "category": "Vehicles - Targeting",
+      "name": "Auto Zoom On Selected Target On / Off (Toggle, Hold)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_targeting_advanced/v_target_under_reticle",
+      "category": "Vehicles - Target Cycling",
+      "name": "Lock Target Under Reticle",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_targeting_advanced/v_target_cycle_in_view_back",
+      "category": "Vehicles - Target Cycling",
+      "name": "Cycle Lock - In View - Back",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_targeting_advanced/v_target_cycle_in_view_fwd",
+      "category": "Vehicles - Target Cycling",
+      "name": "Cycle Lock - In View - Forward",
+      "kind": "button",
+      "default": [
+        "kb1_t"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_targeting_advanced/v_target_cycle_in_view_reset",
+      "category": "Vehicles - Target Cycling",
+      "name": "Cycle Lock - In View - Under Reticle",
+      "kind": "button",
+      "default": [
+        "kb1_t"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_targeting_advanced/v_target_cycle_pinned_back",
+      "category": "Vehicles - Target Cycling",
+      "name": "Cycle Lock - Pinned - Back",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_targeting_advanced/v_target_cycle_pinned_fwd",
+      "category": "Vehicles - Target Cycling",
+      "name": "Cycle Lock - Pinned - Forward",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_targeting_advanced/v_target_cycle_pinned_reset",
+      "category": "Vehicles - Target Cycling",
+      "name": "Cycle Lock - Pinned - Reset to First",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_targeting_advanced/v_target_cycle_attacker_back",
+      "category": "Vehicles - Target Cycling",
+      "name": "Cycle Lock - Attackers - Back",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_targeting_advanced/v_target_cycle_attacker_fwd",
+      "category": "Vehicles - Target Cycling",
+      "name": "Cycle Lock - Attackers - Forward",
+      "kind": "button",
+      "default": [
+        "kb1_4"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_targeting_advanced/v_target_cycle_attacker_reset",
+      "category": "Vehicles - Target Cycling",
+      "name": "Cycle Lock - Attackers - Reset to Closest",
+      "kind": "button",
+      "default": [
+        "kb1_4"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_targeting_advanced/v_target_cycle_hostile_back",
+      "category": "Vehicles - Target Cycling",
+      "name": "Cycle Lock - Hostiles - Back",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_targeting_advanced/v_target_cycle_hostile_fwd",
+      "category": "Vehicles - Target Cycling",
+      "name": "Cycle Lock - Hostiles - Forward",
+      "kind": "button",
+      "default": [
+        "kb1_5"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_targeting_advanced/v_target_cycle_hostile_reset",
+      "category": "Vehicles - Target Cycling",
+      "name": "Cycle Lock - Hostiles - Reset to Closest",
+      "kind": "button",
+      "default": [
+        "kb1_5"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_targeting_advanced/v_target_cycle_friendly_back",
+      "category": "Vehicles - Target Cycling",
+      "name": "Cycle Lock - Friendlies - Back",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_targeting_advanced/v_target_cycle_friendly_fwd",
+      "category": "Vehicles - Target Cycling",
+      "name": "Cycle Lock - Friendlies - Forward",
+      "kind": "button",
+      "default": [
+        "kb1_6"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_targeting_advanced/v_target_cycle_friendly_reset",
+      "category": "Vehicles - Target Cycling",
+      "name": "Cycle Lock - Friendlies - Reset to Closest",
+      "kind": "button",
+      "default": [
+        "kb1_6"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_targeting_advanced/v_target_cycle_all_back",
+      "category": "Vehicles - Target Cycling",
+      "name": "Cycle Lock - All - Back",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_targeting_advanced/v_target_cycle_all_fwd",
+      "category": "Vehicles - Target Cycling",
+      "name": "Cycle Lock - All - Forward",
+      "kind": "button",
+      "default": [
+        "kb1_7"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_targeting_advanced/v_target_cycle_all_reset",
+      "category": "Vehicles - Target Cycling",
+      "name": "Cycle Lock - All - Reset to Closest",
+      "kind": "button",
+      "default": [
+        "kb1_7"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_targeting_advanced/v_target_cycle_subitem_back",
+      "category": "Vehicles - Target Cycling",
+      "name": "Cycle Lock - Sub-Target - Back",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_targeting_advanced/v_target_cycle_subitem_fwd",
+      "category": "Vehicles - Target Cycling",
+      "name": "Cycle Lock - Sub-Target - Forward",
+      "kind": "button",
+      "default": [
+        "kb1_r"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_targeting_advanced/v_target_cycle_subitem_reset",
+      "category": "Vehicles - Target Cycling",
+      "name": "Cycle Lock - Sub-Target - Reset to Main Target",
+      "kind": "button",
+      "default": [
+        "kb1_lalt+r"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_target_hailing/v_target_hail",
+      "category": "Flight - Target Hailing",
+      "name": "Hail Target",
+      "kind": "button",
+      "default": [
+        "kb1_9"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_radar/v_invoke_ping",
+      "category": "Flight - Radar",
+      "name": "Activate Ping (Hold & Release)",
+      "kind": "button",
+      "default": [
+        "kb1_tab"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_scanning/v_scanning_trigger_scan",
+      "category": "Vehicles - Scanning",
+      "name": "Activate Scanning",
+      "kind": "button",
+      "default": [
+        "mo1_mouse1"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_scanning/v_inc_scan_focus_level",
+      "category": "Vehicles - Scanning",
+      "name": "Increase Scanning Angle",
+      "kind": "button",
+      "default": [
+        "js1_button3",
+        "mo1_mwheel_up"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_scanning/v_dec_scan_focus_level",
+      "category": "Vehicles - Scanning",
+      "name": "Decrease Scanning Angle",
+      "kind": "button",
+      "default": [
+        "js1_button4",
+        "mo1_mwheel_down"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_mining/v_toggle_mining_laser_fire",
+      "category": "Vehicles - Mining",
+      "name": "Fire Mining Laser (Toggle)",
+      "kind": "button",
+      "default": [
+        "js1_button1",
+        "kb1_mouse1"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_mining/v_toggle_mining_laser_type",
+      "category": "Vehicles - Mining",
+      "name": "Switch Mining Laser (Toggle)",
+      "kind": "button",
+      "default": [
+        "js1_button2",
+        "kb1_lalt+mouse1"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_mining/v_increase_mining_throttle",
+      "category": "Vehicles - Mining",
+      "name": "Increase Mining Laser Power",
+      "kind": "button",
+      "default": [
+        "js1_button3",
+        "kb1_maxis_z"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_mining/v_decrease_mining_throttle",
+      "category": "Vehicles - Mining",
+      "name": "Decrease Mining Laser Power",
+      "kind": "button",
+      "default": [
+        "js1_button4"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_mining/v_mining_throttle",
+      "category": "Vehicles - Mining",
+      "name": "Increase / Decrease Mining Laser Power",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_mining/v_mining_use_consumable1",
+      "category": "Vehicles - Mining",
+      "name": "Activate Mining Module (Slot 1)",
+      "kind": "button",
+      "default": [
+        "kb1_lalt+1"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_mining/v_mining_use_consumable2",
+      "category": "Vehicles - Mining",
+      "name": "Activate Mining Module (Slot 2)",
+      "kind": "button",
+      "default": [
+        "kb1_lalt+2"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_mining/v_mining_use_consumable3",
+      "category": "Vehicles - Mining",
+      "name": "Activate Mining Module (Slot 3)",
+      "kind": "button",
+      "default": [
+        "kb1_lalt+3"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_mining/v_mining_use_permanent_modifier",
+      "category": "Vehicles - Mining",
+      "name": "Toggle Laser Beam (High / low)",
+      "kind": "button",
+      "default": [
+        "kb1_lalt+4"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_mining/v_jettison_volatile_cargo",
+      "category": "Vehicles - Mining",
+      "name": "Jettison Cargo",
+      "kind": "button",
+      "default": [
+        "kb1_lalt+j"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_salvage/tractor_beam_vehicle_increase_distance",
+      "category": "Vehicles - Salvage",
+      "name": "Tractor Beam Vehicle- Increase Distance",
+      "kind": "button",
+      "default": [
+        "mo1_mwheel_up"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_salvage/tractor_beam_vehicle_decrease_distance",
+      "category": "Vehicles - Salvage",
+      "name": "Tractor Beam Vehicle - Decrease Distance",
+      "kind": "button",
+      "default": [
+        "mo1_mwheel_down"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_salvage/v_salvage_toggle_fire_focused",
+      "category": "Vehicles - Salvage",
+      "name": "Toggle Fire Focused",
+      "kind": "button",
+      "default": [
+        "js1_button1",
+        "mo1_mouse1"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_salvage/v_salvage_toggle_fire_left",
+      "category": "Vehicles - Salvage",
+      "name": "Toggle Fire Left",
+      "kind": "button",
+      "default": [
+        "kb1_ralt+a"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_salvage/v_salvage_toggle_fire_right",
+      "category": "Vehicles - Salvage",
+      "name": "Toggle Fire Right",
+      "kind": "button",
+      "default": [
+        "kb1_ralt+d"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_salvage/v_salvage_toggle_fire_fracture",
+      "category": "Vehicles - Salvage",
+      "name": "Toggle Fire Fracture",
+      "kind": "button",
+      "default": [
+        "kb1_ralt+w"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_salvage/v_salvage_toggle_fire_disintegrate",
+      "category": "Vehicles - Salvage",
+      "name": "Toggle Fire Disintegrate",
+      "kind": "button",
+      "default": [
+        "kb1_ralt+s"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_salvage/v_salvage_toggle_gimbal_mode",
+      "category": "Vehicles - Salvage",
+      "name": "Salvage Mode Gimbal (Toggle)",
+      "kind": "button",
+      "default": [
+        "kb1_g"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_salvage/v_salvage_reset_gimbal",
+      "category": "Vehicles - Salvage",
+      "name": "Salvage Mode Gimbal Reset",
+      "kind": "button",
+      "default": [
+        "kb1_lalt+g"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_salvage/v_salvage_increase_beam_spacing",
+      "category": "Vehicles - Salvage",
+      "name": "Increase Beam Spacing",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_salvage/v_salvage_decrease_beam_spacing",
+      "category": "Vehicles - Salvage",
+      "name": "Decrease Beam Spacing",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_salvage/v_salvage_beam_spacing_rel",
+      "category": "Vehicles - Salvage",
+      "name": "Relative Beam Spacing",
+      "kind": "button",
+      "default": [
+        "kb1_maxis_z"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_salvage/v_salvage_beam_spacing_abs",
+      "category": "Vehicles - Salvage",
+      "name": "Absolute Beam Spacing",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_salvage/v_salvage_toggle_beam_spacing_axis",
+      "category": "Vehicles - Salvage",
+      "name": "Salvage Beam Axis (Toggle)",
+      "kind": "button",
+      "default": [
+        "kb1_lalt+mouse2"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_salvage/v_salvage_cycle_modifiers_focused",
+      "category": "Vehicles - Salvage",
+      "name": "Cycle Focused Salvage Modifiers",
+      "kind": "button",
+      "default": [
+        "mo1_mouse2"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_salvage/v_salvage_cycle_modifiers_left",
+      "category": "Vehicles - Salvage",
+      "name": "Cycle Left Salvage Modifiers",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_salvage/v_salvage_cycle_modifiers_right",
+      "category": "Vehicles - Salvage",
+      "name": "Cycle Right Salvage Modifiers",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_salvage/v_salvage_cycle_modifiers_structural",
+      "category": "Vehicles - Salvage",
+      "name": "Cycle Structural Salvage Modes",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_salvage/v_salvage_focus_all_heads",
+      "category": "Vehicles - Salvage",
+      "name": "Focus all salvage heads",
+      "kind": "button",
+      "default": [
+        "kb1_lalt+s"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_salvage/v_salvage_focus_left",
+      "category": "Vehicles - Salvage",
+      "name": "Focus left salvage head",
+      "kind": "button",
+      "default": [
+        "kb1_lalt+a"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_salvage/v_salvage_focus_right",
+      "category": "Vehicles - Salvage",
+      "name": "Focus right salvage head",
+      "kind": "button",
+      "default": [
+        "kb1_lalt+d"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_salvage/v_salvage_focus_fracture",
+      "category": "Vehicles - Salvage",
+      "name": "Focus Fracture tool",
+      "kind": "button",
+      "default": [
+        "kb1_lalt+w"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_salvage/v_salvage_focus_disintegrate",
+      "category": "Vehicles - Salvage",
+      "name": "Focus Disintegration tool",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_salvage/v_salvage_nudge_up__left",
+      "category": "Vehicles - Salvage",
+      "name": "Nudge left salvage tool up",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_salvage/v_salvage_nudge_down__left",
+      "category": "Vehicles - Salvage",
+      "name": "Nudge left salvage tool down",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_salvage/v_salvage_nudge_left__left",
+      "category": "Vehicles - Salvage",
+      "name": "Nudge left salvage tool left",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_salvage/v_salvage_nudge_right__left",
+      "category": "Vehicles - Salvage",
+      "name": "Nudge left salvage tool right",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_salvage/v_salvage_nudge_up__right",
+      "category": "Vehicles - Salvage",
+      "name": "Nudge right salvage tool up",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_salvage/v_salvage_nudge_down__right",
+      "category": "Vehicles - Salvage",
+      "name": "Nudge right salvage tool down",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_salvage/v_salvage_nudge_left__right",
+      "category": "Vehicles - Salvage",
+      "name": "Nudge right salvage tool left",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_salvage/v_salvage_nudge_right__right",
+      "category": "Vehicles - Salvage",
+      "name": "Nudge right salvage tool right",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "turret_movement/turret_pitch_up",
+      "category": "Turret Movement",
+      "name": "Pitch up",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "turret_movement/turret_pitch_down",
+      "category": "Turret Movement",
+      "name": "Pitch down",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "turret_movement/turret_pitch",
+      "category": "Turret Movement",
+      "name": "Pitch",
+      "kind": "axis",
+      "default": [
+        "js1_y"
+      ],
+      "invert": "turret_aim_pitch"
+    },
+    {
+      "id": "turret_movement/turret_yaw_left",
+      "category": "Turret Movement",
+      "name": "Yaw left",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "turret_movement/turret_yaw_right",
+      "category": "Turret Movement",
+      "name": "Yaw right",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "turret_movement/turret_yaw",
+      "category": "Turret Movement",
+      "name": "Yaw",
+      "kind": "axis",
+      "default": [
+        "js1_x"
+      ],
+      "invert": "turret_aim_yaw"
+    },
+    {
+      "id": "turret_movement/turret_toggle_mouse_mode",
+      "category": "Turret Movement",
+      "name": "Toggle Turret Mouse Movement (VJoy, FPS style)",
+      "kind": "button",
+      "default": [
+        "kb1_q"
+      ],
+      "invert": null
+    },
+    {
+      "id": "turret_movement/turret_mouse_mode_cycle",
+      "category": "Turret Movement",
+      "name": "Turret Mouse Mode - Cycle Modes",
+      "kind": "button",
+      "default": [
+        "kb1_q"
+      ],
+      "invert": null
+    },
+    {
+      "id": "turret_movement/turret_mouse_mode_set_vjoy",
+      "category": "Turret Movement",
+      "name": "Turret Mouse Mode - VJoy Dragging",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "turret_movement/turret_mouse_mode_set_1to1",
+      "category": "Turret Movement",
+      "name": "Turret Mouse Mode - Relative Dragging",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "turret_movement/turret_mouse_mode_set_pointer",
+      "category": "Turret Movement",
+      "name": "Turret Mouse Mode - Pointer",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "turret_movement/turret_remote_exit",
+      "category": "Turret Movement",
+      "name": "Exit Remote Turret",
+      "kind": "button",
+      "default": [
+        "kb1_y"
+      ],
+      "invert": null
+    },
+    {
+      "id": "turret_movement/turret_gyromode",
+      "category": "Turret Movement",
+      "name": "Turret Gyro Stabilization (Toggle)",
+      "kind": "button",
+      "default": [
+        "kb1_e"
+      ],
+      "invert": null
+    },
+    {
+      "id": "turret_movement/turret_remote_cycle_next",
+      "category": "Turret Movement",
+      "name": "Next Remote Turret",
+      "kind": "button",
+      "default": [
+        "kb1_d"
+      ],
+      "invert": null
+    },
+    {
+      "id": "turret_movement/turret_remote_cycle_prev",
+      "category": "Turret Movement",
+      "name": "Previous Remote Turret",
+      "kind": "button",
+      "default": [
+        "kb1_a"
+      ],
+      "invert": null
+    },
+    {
+      "id": "turret_advanced/turret_esp_toggle",
+      "category": "Turret Advanced",
+      "name": "Turret E.S.P. Toggle On / Off",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "turret_advanced/turret_esp_hold",
+      "category": "Turret Advanced",
+      "name": "Turret E.S.P. - Enable Temporarily (Hold)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "turret_advanced/turret_recenter",
+      "category": "Turret Advanced",
+      "name": "Recenter Turret (Hold)",
+      "kind": "button",
+      "default": [
+        "kb1_c"
+      ],
+      "invert": null
+    },
+    {
+      "id": "turret_advanced/turret_limiter_toggle",
+      "category": "Turret Advanced",
+      "name": "Turret - Speed Limiter - On/Off (Hold/Toggle)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "turret_advanced/turret_limiter_rel",
+      "category": "Turret Advanced",
+      "name": "Turret - Speed Limiter (rel)",
+      "kind": "button",
+      "default": [
+        "mo1_lalt+maxis_z"
+      ],
+      "invert": null
+    },
+    {
+      "id": "turret_advanced/turret_limiter_rel_increase",
+      "category": "Turret Advanced",
+      "name": "Turret - Speed Limiter - Increase (rel)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "turret_advanced/turret_limiter_rel_decrease",
+      "category": "Turret Advanced",
+      "name": "Turret - Speed Limiter - Decrease (rel)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "turret_advanced/turret_limiter_abs",
+      "category": "Turret Advanced",
+      "name": "Turret - Speed Limiter (abs)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "turret_advanced/turret_change_position",
+      "category": "Turret Advanced",
+      "name": "Change Turret Position",
+      "kind": "button",
+      "default": [
+        "kb1_s"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_gimbals_state_toggle",
+      "category": "Vehicles - Weapons",
+      "name": "Gimbal State - Toggle Locked / Unlocked",
+      "kind": "button",
+      "default": [
+        "kb1_g"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_gimbals_state_set_locked",
+      "category": "Vehicles - Weapons",
+      "name": "Gimbal State - Set Locked",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_gimbals_state_set_unlocked",
+      "category": "Vehicles - Weapons",
+      "name": "Gimbal State - Set Unlocked",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_gimbals_unlocked_cycle_source",
+      "category": "Vehicles - Weapons",
+      "name": "Gimbal State - Unlocked - Cycle Source (VJoy / View)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_aim_type_cycle",
+      "category": "Vehicles - Weapons",
+      "name": "Aim Mode - Cycle",
+      "kind": "button",
+      "default": [
+        "kb1_ralt+g"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_aim_type_set_pip_aiming",
+      "category": "Vehicles - Weapons",
+      "name": "Aim Mode - Set to PIP Aiming",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_aim_type_set_painting",
+      "category": "Vehicles - Weapons",
+      "name": "Aim Mode - Set to Painting",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_aim_type_set_auto",
+      "category": "Vehicles - Weapons",
+      "name": "Aim Mode - Set to Automatic",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_staggered_fire_toggle",
+      "category": "Vehicles - Weapons",
+      "name": "Staggered Fire - Toggle On / Off",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_staggered_fire_on",
+      "category": "Vehicles - Weapons",
+      "name": "Staggered Fire - On",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_staggered_fire_off",
+      "category": "Vehicles - Weapons",
+      "name": "Staggered Fire - Off",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_suppress_aim_assists_hold",
+      "category": "Vehicles - Weapons",
+      "name": "Suppress Aim Assists (Hold)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_pip_toggle_lead_lag",
+      "category": "Vehicles - Weapons",
+      "name": "Toggle Lead / Lag PIPs",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_pip_set_lag",
+      "category": "Vehicles - Weapons",
+      "name": "Set Lag PIPs",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_pip_set_lead",
+      "category": "Vehicles - Weapons",
+      "name": "Set Lead PIPs",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_pip_combination_type_toggle",
+      "category": "Vehicles - Weapons",
+      "name": "PIP Combination Type: Toggle",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_pip_combination_type_set_single",
+      "category": "Vehicles - Weapons",
+      "name": "PIP Combination Type: Set One PIP Per Weapon",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_pip_combination_type_set_combined_weapon_group",
+      "category": "Vehicles - Weapons",
+      "name": "PIP Combination Type: Set One PIP Per Weapon Type",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_pip_prec_line_toggle",
+      "category": "Vehicles - Weapons",
+      "name": "PIP Precision Lines Toggle",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_pip_prec_line_on",
+      "category": "Vehicles - Weapons",
+      "name": "PIP Precision Lines On",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_pip_prec_line_off",
+      "category": "Vehicles - Weapons",
+      "name": "PIP Precision Lines Off",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_pip_fade_toggle",
+      "category": "Vehicles - Weapons",
+      "name": "PIP Fading Toggle",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_pip_fade_on",
+      "category": "Vehicles - Weapons",
+      "name": "PIP Fading On",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_pip_fade_off",
+      "category": "Vehicles - Weapons",
+      "name": "PIP Fading Off",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_ui_scale_toggle",
+      "category": "Vehicles - Weapons",
+      "name": "Gunnery UI Magnification Toggle",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_ui_scale_on",
+      "category": "Vehicles - Weapons",
+      "name": "Gunnery UI Magnification On",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_ui_scale_off",
+      "category": "Vehicles - Weapons",
+      "name": "Gunnery UI Magnification Off",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_convergence_distance_rel",
+      "category": "Vehicles - Weapons",
+      "name": "Manual Convergence Distance (rel.)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_convergence_distance_rel_increase",
+      "category": "Vehicles - Weapons",
+      "name": "Manual Convergence Distance - Increase",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_convergence_distance_rel_decrease",
+      "category": "Vehicles - Weapons",
+      "name": "Manual Convergence Distance - Decrease",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_convergence_distance_abs",
+      "category": "Vehicles - Weapons",
+      "name": "Manual Convergence Distance (abs.)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_convergence_distance_set_default",
+      "category": "Vehicles - Weapons",
+      "name": "Manual Convergence Distance - Reset",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_preset_attack",
+      "category": "Vehicles - Weapons",
+      "name": "Weapon Preset - Fire",
+      "kind": "button",
+      "default": [
+        "js1_button1",
+        "kb1_mouse1"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_preset_fire_guns0",
+      "category": "Vehicles - Weapons",
+      "name": "Weapon Presets - Fire Guns Group 1",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_preset_fire_guns1",
+      "category": "Vehicles - Weapons",
+      "name": "Weapon Presets - Fire Guns Group 2",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_preset_fire_guns2",
+      "category": "Vehicles - Weapons",
+      "name": "Weapon Presets - Fire Guns Group 3",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_preset_fire_guns3",
+      "category": "Vehicles - Weapons",
+      "name": "Weapon Presets - Fire Guns Group 4",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_preset_next",
+      "category": "Vehicles - Weapons",
+      "name": "Weapon Presets - Next",
+      "kind": "button",
+      "default": [
+        "js1_button1",
+        "kb1_mwheel_down"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_preset_prev",
+      "category": "Vehicles - Weapons",
+      "name": "Weapon Presets - Previous",
+      "kind": "button",
+      "default": [
+        "js1_button1",
+        "kb1_mwheel_up"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_preset_next_overflow",
+      "category": "Vehicles - Weapons",
+      "name": "Weapon Presets - Next (Overflow)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_preset_prev_overflow",
+      "category": "Vehicles - Weapons",
+      "name": "Weapon Presets - Previous (Overflow)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_preset_guns0",
+      "category": "Vehicles - Weapons",
+      "name": "Weapon Presets - Set Guns Group 1",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_preset_guns1",
+      "category": "Vehicles - Weapons",
+      "name": "Weapon Presets - Set Guns Group 2",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_preset_guns2",
+      "category": "Vehicles - Weapons",
+      "name": "Weapon Presets - Set Guns Group 3",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_preset_guns3",
+      "category": "Vehicles - Weapons",
+      "name": "Weapon Presets - Set Guns Group 4",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_preset_emp",
+      "category": "Vehicles - Weapons",
+      "name": "Weapon Presets - Set EMPs",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_preset_qid_jammer",
+      "category": "Vehicles - Weapons",
+      "name": "Weapon Presets - Set Quantum Jammers (short range)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_preset_qid_pulse",
+      "category": "Vehicles - Weapons",
+      "name": "Weapon Presets - Set Quantum Snares / Pulse (long range)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_weapons/v_weapon_preset_qid",
+      "category": "Vehicles - Weapons",
+      "name": "Weapon Presets - Set QIDs",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_missiles/v_weapon_toggle_launch_missile",
+      "category": "Vehicles - Missiles",
+      "name": "Launch Missiles (Tap)",
+      "kind": "button",
+      "default": [
+        "js1_button1",
+        "kb1_mouse1"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_missiles/v_weapon_launch_missile",
+      "category": "Vehicles - Missiles",
+      "name": "Launch Missiles (Hold)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_missiles/v_weapon_cycle_missile_fwd",
+      "category": "Vehicles - Missiles",
+      "name": "Cycle Next Missile Type",
+      "kind": "button",
+      "default": [
+        "js1_button2",
+        "kb1_mwheel_down"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_missiles/v_weapon_cycle_missile_back",
+      "category": "Vehicles - Missiles",
+      "name": "Cycle Previous Missile Type",
+      "kind": "button",
+      "default": [
+        "kb1_mwheel_up"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_missiles/v_weapon_increase_max_missiles",
+      "category": "Vehicles - Missiles",
+      "name": "Increase Number of Armed Missiles",
+      "kind": "button",
+      "default": [
+        "kb1_g"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_missiles/v_weapon_decrease_max_missiles",
+      "category": "Vehicles - Missiles",
+      "name": "Decrease Number of Armed Missiles",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_missiles/v_weapon_reset_max_missiles",
+      "category": "Vehicles - Missiles",
+      "name": "Reset Number of Armed Missiles",
+      "kind": "button",
+      "default": [
+        "kb1_lalt+g"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_missiles/v_weapon_bombing_toggle_desired_impact_point",
+      "category": "Vehicles - Missiles",
+      "name": "Bombs - Toggle Desired Impact Point (Tap)",
+      "kind": "button",
+      "default": [
+        "kb1_lalt+b"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_missiles/v_weapon_bombing_toggle_desired_impact_point_hold",
+      "category": "Vehicles - Missiles",
+      "name": "Bombs - Toggle Desired Impact Point (Hold)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_missiles/v_weapon_bombing_hud_range_increase",
+      "category": "Vehicles - Missiles",
+      "name": "Bombs - Increase HUD Range",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_missiles/v_weapon_bombing_hud_range_decrease",
+      "category": "Vehicles - Missiles",
+      "name": "Bombs - Decrease HUD Range",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_missiles/v_weapon_bombing_hud_range_reset",
+      "category": "Vehicles - Missiles",
+      "name": "Bombs - Reset HUD Range",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_missiles/v_weapon_launch_missile_cinematic",
+      "category": "Vehicles - Missiles",
+      "name": "Enable Cinematic Camera (Toggle)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_missiles/v_weapon_launch_missile_cinematic_hold",
+      "category": "Vehicles - Missiles",
+      "name": "Enable Cinematic Camera (Hold)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_defensive/v_weapon_countermeasure_decoy_launch",
+      "category": "Vehicles - Shields and Countermeasures",
+      "name": "Decoy - Launch Burst (tap), Set and Launch Burst (hold)",
+      "kind": "button",
+      "default": [
+        "js1_button3",
+        "kb1_h"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_defensive/v_weapon_countermeasure_decoy_burst_increase",
+      "category": "Vehicles - Shields and Countermeasures",
+      "name": "Decoy - Increase Burst Size (tap)",
+      "kind": "button",
+      "default": [
+        "kb1_ralt+h"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_defensive/v_weapon_countermeasure_decoy_burst_decrease",
+      "category": "Vehicles - Shields and Countermeasures",
+      "name": "Decoy - Decrease Burst Size (tap)",
+      "kind": "button",
+      "default": [
+        "kb1_lalt+h"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_defensive/v_weapon_countermeasure_decoy_launch_panic",
+      "category": "Vehicles - Shields and Countermeasures",
+      "name": "Decoy - Panic Launch (tap)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_defensive/v_weapon_countermeasure_noise_launch",
+      "category": "Vehicles - Shields and Countermeasures",
+      "name": "Noise - Deploy (Tap)",
+      "kind": "button",
+      "default": [
+        "js1_button5",
+        "kb1_j"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_defensive/v_shield_raise_level_forward",
+      "category": "Vehicles - Shields and Countermeasures",
+      "name": "Shield raise level front",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_defensive/v_shield_raise_level_back",
+      "category": "Vehicles - Shields and Countermeasures",
+      "name": "Shield raise level back",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_defensive/v_shield_raise_level_left",
+      "category": "Vehicles - Shields and Countermeasures",
+      "name": "Shield raise level left",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_defensive/v_shield_raise_level_right",
+      "category": "Vehicles - Shields and Countermeasures",
+      "name": "Shield raise level right",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_defensive/v_shield_raise_level_up",
+      "category": "Vehicles - Shields and Countermeasures",
+      "name": "Shield raise level top",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_defensive/v_shield_raise_level_down",
+      "category": "Vehicles - Shields and Countermeasures",
+      "name": "Shield raise level bottom",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_defensive/v_shield_reset_level",
+      "category": "Vehicles - Shields and Countermeasures",
+      "name": "Shield reset levels",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_power/v_power_toggle",
+      "category": "Flight - Power",
+      "name": "Toggle Power - All",
+      "kind": "button",
+      "default": [
+        "kb1_u"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_power/v_power_set_on",
+      "category": "Flight - Power",
+      "name": "Set Power On",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_power/v_power_set_off",
+      "category": "Flight - Power",
+      "name": "Set Power Off",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_power/v_power_toggle_thrusters",
+      "category": "Flight - Power",
+      "name": "Toggle Power - Thrusters",
+      "kind": "button",
+      "default": [
+        "kb1_i"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_power/v_power_set_thrusters_on",
+      "category": "Flight - Power",
+      "name": "Set Thrusters Power On",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_power/v_power_set_thrusters_off",
+      "category": "Flight - Power",
+      "name": "Set Thrusters Power Off",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_power/v_power_toggle_shields",
+      "category": "Flight - Power",
+      "name": "Toggle Power - Shields",
+      "kind": "button",
+      "default": [
+        "kb1_o"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_power/v_power_set_shields_on",
+      "category": "Flight - Power",
+      "name": "Set Shields Power On",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_power/v_power_set_shields_off",
+      "category": "Flight - Power",
+      "name": "Set Shields Power Off",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_power/v_power_toggle_weapons",
+      "category": "Flight - Power",
+      "name": "Toggle Power - Weapons",
+      "kind": "button",
+      "default": [
+        "kb1_p"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_power/v_power_set_weapons_on",
+      "category": "Flight - Power",
+      "name": "Set Weapons Power On",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_power/v_power_set_weapons_off",
+      "category": "Flight - Power",
+      "name": "Set Weapons Power Off",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_power/v_power_throttle_down",
+      "category": "Flight - Power",
+      "name": "Decrease Throttle",
+      "kind": "button",
+      "default": [
+        "kb1_f9"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_power/v_power_throttle_min",
+      "category": "Flight - Power",
+      "name": "Decrease Throttle to Min",
+      "kind": "button",
+      "default": [
+        "kb1_f9"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_power/v_power_throttle_up",
+      "category": "Flight - Power",
+      "name": "Increase Throttle",
+      "kind": "button",
+      "default": [
+        "kb1_f10"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_power/v_power_throttle_max",
+      "category": "Flight - Power",
+      "name": "Increase Throttle to Max",
+      "kind": "button",
+      "default": [
+        "kb1_f10"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_power/v_engineering_assignment_engine_increase",
+      "category": "Flight - Power",
+      "name": "Engines - Increase (Tap)",
+      "kind": "button",
+      "default": [
+        "kb1_f6"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_power/v_engineering_assignment_engine_decrease",
+      "category": "Flight - Power",
+      "name": "Engines - Decrease (Tap)",
+      "kind": "button",
+      "default": [
+        "kb1_f6+lalt"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_power/v_engineering_assignment_engine_max",
+      "category": "Flight - Power",
+      "name": "Engines - Set to Max (Hold)",
+      "kind": "button",
+      "default": [
+        "kb1_f6"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_power/v_engineering_assignment_engine_min",
+      "category": "Flight - Power",
+      "name": "Engines - Set to Min (Hold)",
+      "kind": "button",
+      "default": [
+        "kb1_f6+lalt"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_power/v_engineering_assignment_shields_increase",
+      "category": "Flight - Power",
+      "name": "Shields - Increase (Tap)",
+      "kind": "button",
+      "default": [
+        "kb1_f7"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_power/v_engineering_assignment_shields_decrease",
+      "category": "Flight - Power",
+      "name": "Shields - Decrease (Tap)",
+      "kind": "button",
+      "default": [
+        "kb1_f7+lalt"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_power/v_engineering_assignment_shields_max",
+      "category": "Flight - Power",
+      "name": "Shields - Set to Max (Hold)",
+      "kind": "button",
+      "default": [
+        "kb1_f7"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_power/v_engineering_assignment_shields_min",
+      "category": "Flight - Power",
+      "name": "Shields - Set to Min (Hold)",
+      "kind": "button",
+      "default": [
+        "kb1_f7+lalt"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_power/v_engineering_assignment_weapons_increase",
+      "category": "Flight - Power",
+      "name": "Weapons - Increase (Tap)",
+      "kind": "button",
+      "default": [
+        "kb1_f5"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_power/v_engineering_assignment_weapons_decrease",
+      "category": "Flight - Power",
+      "name": "Weapons - Decrease (Tap)",
+      "kind": "button",
+      "default": [
+        "kb1_f5+lalt"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_power/v_engineering_assignment_weapons_max",
+      "category": "Flight - Power",
+      "name": "Weapons - Set to Max (Hold)",
+      "kind": "button",
+      "default": [
+        "kb1_f5"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_power/v_engineering_assignment_weapons_min",
+      "category": "Flight - Power",
+      "name": "Weapons - Set to Min (Hold)",
+      "kind": "button",
+      "default": [
+        "kb1_f5+lalt"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_power/v_engineering_assignment_reset",
+      "category": "Flight - Power",
+      "name": "Reset Assignments",
+      "kind": "button",
+      "default": [
+        "kb1_f8"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_hud/v_cycle_pitch_ladder_mode",
+      "category": "Flight - HUD",
+      "name": "Cycle Pitch Ladder Mode",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spaceship_hud/mobiglas",
+      "category": "Flight - HUD",
+      "name": "mobiGlas (Toggle)",
+      "kind": "button",
+      "default": [
+        "kb1_f1"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_hud/v_hud_open_scoreboard",
+      "category": "Flight - HUD",
+      "name": "Scoreboard",
+      "kind": "button",
+      "default": [
+        "kb1_f1"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_hud/v_starmap",
+      "category": "Flight - HUD",
+      "name": "Map",
+      "kind": "button",
+      "default": [
+        "kb1_f2"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spaceship_hud/visor_wipe",
+      "category": "Flight - HUD",
+      "name": "Wipe Helmet Visor",
+      "kind": "button",
+      "default": [
+        "kb1_lalt+x"
+      ],
+      "invert": null
+    },
+    {
+      "id": "lights_controller/v_lights",
+      "category": "Lights",
+      "name": "Headlights (Toggle)",
+      "kind": "button",
+      "default": [
+        "kb1_l"
+      ],
+      "invert": null
+    },
+    {
+      "id": "lights_controller/v_lights_on",
+      "category": "Lights",
+      "name": "Headlights (Enable) (v_lights_on)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "lights_controller/v_lights_off",
+      "category": "Lights",
+      "name": "Headlights (Enable) (v_lights_off)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "stopwatch/stopwatch_reset",
+      "category": "Stop Watch",
+      "name": "Reset (Long Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "stopwatch/stopwatch_trigger",
+      "category": "Stop Watch",
+      "name": "Start / Pause (Short Press)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player/moveleft",
+      "category": "On Foot - All",
+      "name": "Move Left",
+      "kind": "button",
+      "default": [
+        "kb1_a"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/moveright",
+      "category": "On Foot - All",
+      "name": "Move Right",
+      "kind": "button",
+      "default": [
+        "kb1_d"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/moveforward",
+      "category": "On Foot - All",
+      "name": "Move Forward",
+      "kind": "button",
+      "default": [
+        "kb1_w"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/moveback",
+      "category": "On Foot - All",
+      "name": "Move Backwards",
+      "kind": "button",
+      "default": [
+        "kb1_s"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/gp_movex",
+      "category": "On Foot - All",
+      "name": "Move Left / Right",
+      "kind": "axis",
+      "default": [],
+      "invert": "fps_move_lateral"
+    },
+    {
+      "id": "player/gp_movey",
+      "category": "On Foot - All",
+      "name": "Move Forward / Backward",
+      "kind": "axis",
+      "default": [],
+      "invert": "fps_move_longitudinal"
+    },
+    {
+      "id": "player/gp_rotateyaw",
+      "category": "On Foot - All",
+      "name": "Look (Yaw)",
+      "kind": "axis",
+      "default": [],
+      "invert": "fps_view_yaw"
+    },
+    {
+      "id": "player/gp_rotatepitch",
+      "category": "On Foot - All",
+      "name": "Look (Pitch)",
+      "kind": "axis",
+      "default": [],
+      "invert": "fps_view_pitch"
+    },
+    {
+      "id": "player/jump",
+      "category": "On Foot - All",
+      "name": "Jump",
+      "kind": "button",
+      "default": [
+        "kb1_space"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/jump_hold",
+      "category": "On Foot - All",
+      "name": "Jump Thrusters - Activate (hold)",
+      "kind": "button",
+      "default": [
+        "kb1_space"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/jump_release",
+      "category": "On Foot - All",
+      "name": "Jump Thrusters - Release",
+      "kind": "button",
+      "default": [
+        "kb1_space"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/crouch",
+      "category": "On Foot - All",
+      "name": "Crouch",
+      "kind": "button",
+      "default": [
+        "kb1_c"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/gp_jump",
+      "category": "On Foot - All",
+      "name": "Jump (gamepad)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player/gp_crouch",
+      "category": "On Foot - All",
+      "name": "Crouch (gamepad)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player/prone",
+      "category": "On Foot - All",
+      "name": "Prone",
+      "kind": "button",
+      "default": [
+        "kb1_lctrl"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/sprint",
+      "category": "On Foot - All",
+      "name": "Sprint",
+      "kind": "button",
+      "default": [
+        "kb1_lshift"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/walk",
+      "category": "On Foot - All",
+      "name": "Walk",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player/leanleft",
+      "category": "On Foot - All",
+      "name": "Lean Left",
+      "kind": "button",
+      "default": [
+        "kb1_q"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/leanright",
+      "category": "On Foot - All",
+      "name": "Lean Right",
+      "kind": "button",
+      "default": [
+        "kb1_e"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/ledgegrab",
+      "category": "On Foot - All",
+      "name": "Climb Ledges",
+      "kind": "button",
+      "default": [
+        "kb1_space"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/attack1",
+      "category": "On Foot - All",
+      "name": "Firearm - Attack (attack1)",
+      "kind": "button",
+      "default": [
+        "mo1_mouse1"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/attackSecondary",
+      "category": "On Foot - All",
+      "name": "Tool - Secondary Fire",
+      "kind": "button",
+      "default": [
+        "mo1_mouse2"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/melee_AttackLightLeft",
+      "category": "On Foot - All",
+      "name": "Melee - Attack Light Left",
+      "kind": "button",
+      "default": [
+        "mo1_mouse1"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/melee_AttackLightRight",
+      "category": "On Foot - All",
+      "name": "Melee - Attack Light Right",
+      "kind": "button",
+      "default": [
+        "mo1_mouse2"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/melee_AttackHeavyLeft",
+      "category": "On Foot - All",
+      "name": "Melee - Attack Heavy Left (Hold)",
+      "kind": "button",
+      "default": [
+        "mo1_mouse1"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/melee_AttackHeavyRight",
+      "category": "On Foot - All",
+      "name": "Melee - Attack Heavy Right (Hold)",
+      "kind": "button",
+      "default": [
+        "mo1_mouse2"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/melee_block",
+      "category": "On Foot - All",
+      "name": "Melee - Block (Hold)",
+      "kind": "button",
+      "default": [
+        "mo1_mouse1_2"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/melee_AttackSyringeStab",
+      "category": "On Foot - All",
+      "name": "Medical Pen - Inject Other",
+      "kind": "button",
+      "default": [
+        "mo1_mouse2"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/melee_dodgeLeft",
+      "category": "On Foot - All",
+      "name": "Dodge left",
+      "kind": "button",
+      "default": [
+        "kb1_a"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/melee_dodgeRight",
+      "category": "On Foot - All",
+      "name": "Dodge Right",
+      "kind": "button",
+      "default": [
+        "kb1_d"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/melee_dodgeBack",
+      "category": "On Foot - All",
+      "name": "Dodge Back",
+      "kind": "button",
+      "default": [
+        "kb1_s"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/weapon_melee",
+      "category": "On Foot - All",
+      "name": "Melee - Attack (Ranged Weapon + Takedowns) (weapon_melee)",
+      "kind": "button",
+      "default": [
+        "mo1_mouse3"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/takedown_nonLethal",
+      "category": "On Foot - All",
+      "name": "Melee - Attack (Ranged Weapon + Takedowns) (takedown_nonLethal)",
+      "kind": "button",
+      "default": [
+        "mo1_mouse3"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/throw_overhand",
+      "category": "On Foot - All",
+      "name": "Throw - Overarm & Two-Handed",
+      "kind": "button",
+      "default": [
+        "mo1_mouse1"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/throw_underhand",
+      "category": "On Foot - All",
+      "name": "Throw - Underarm",
+      "kind": "button",
+      "default": [
+        "mo1_mouse2"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/zoom",
+      "category": "On Foot - All",
+      "name": "Aim Down Sight",
+      "kind": "button",
+      "default": [
+        "mo1_mouse2"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/interact_with_scope",
+      "category": "On Foot - All",
+      "name": "Interact With Scope (ADS)",
+      "kind": "button",
+      "default": [
+        "kb1_lshift"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/toggle_lowered",
+      "category": "On Foot - All",
+      "name": "Weapon Stance (Toggle)",
+      "kind": "button",
+      "default": [
+        "kb1_lalt+r"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/select_primary_pit",
+      "category": "On Foot - All",
+      "name": "Select Primary Weapon",
+      "kind": "button",
+      "default": [
+        "kb1_1"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/select_secondary_pit",
+      "category": "On Foot - All",
+      "name": "Select Secondary Weapon",
+      "kind": "button",
+      "default": [
+        "kb1_2"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/select_sidearm_pit",
+      "category": "On Foot - All",
+      "name": "Select Sidearm",
+      "kind": "button",
+      "default": [
+        "kb1_3"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/select_meleeweapon_pit",
+      "category": "On Foot - All",
+      "name": "Select Melee",
+      "kind": "button",
+      "default": [
+        "kb1_v"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/select_gadget_pit",
+      "category": "On Foot - All",
+      "name": "Select Gadget",
+      "kind": "button",
+      "default": [
+        "kb1_5"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/selectUnarmedCombat",
+      "category": "On Foot - All",
+      "name": "Unarmed Combat",
+      "kind": "button",
+      "default": [
+        "kb1_6"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/nextweapon",
+      "category": "On Foot - All",
+      "name": "Next Weapon",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player/prevweapon",
+      "category": "On Foot - All",
+      "name": "Previous Weapon",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player/reload",
+      "category": "On Foot - All",
+      "name": "Reload",
+      "kind": "button",
+      "default": [
+        "kb1_r"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/reloadSecondary",
+      "category": "On Foot - All",
+      "name": "Reload Secondary Fire",
+      "kind": "button",
+      "default": [
+        "kb1_lalt+b"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/ammoRepool",
+      "category": "On Foot - All",
+      "name": "Repool Ammunition",
+      "kind": "button",
+      "default": [
+        "kb1_lalt+1"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/holster",
+      "category": "On Foot - All",
+      "name": "Holster Weapon",
+      "kind": "button",
+      "default": [
+        "kb1_r"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/drop",
+      "category": "On Foot - All",
+      "name": "Drop Item",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player/inspect",
+      "category": "On Foot - All",
+      "name": "Inspect Item",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player/customize",
+      "category": "On Foot - All",
+      "name": "Customize Weapon",
+      "kind": "button",
+      "default": [
+        "kb1_j"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/stabilize",
+      "category": "On Foot - All",
+      "name": "Hold Breath (ADS)",
+      "kind": "button",
+      "default": [
+        "kb1_lshift"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/weapon_auxiliary_action",
+      "category": "On Foot - All",
+      "name": "FPS Underbarrel Attachment Action",
+      "kind": "button",
+      "default": [
+        "kb1_u"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/weapon_change_firemode",
+      "category": "On Foot - All",
+      "name": "Change Fire Mode",
+      "kind": "button",
+      "default": [
+        "kb1_b"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/weapon_zeroing_decrease",
+      "category": "On Foot - All",
+      "name": "Weapon Zeroing Decrease",
+      "kind": "button",
+      "default": [
+        "kb1_pgdn"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/weapon_zeroing_increase",
+      "category": "On Foot - All",
+      "name": "Weapon Zeroing Increase / Auto",
+      "kind": "button",
+      "default": [
+        "kb1_pgup"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/fixed_speed_increment",
+      "category": "On Foot - All",
+      "name": "Default Movement Speed Increase (fixed_speed_increment)",
+      "kind": "button",
+      "default": [
+        "mo1_mwheel_up"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/fixed_speed_decrement",
+      "category": "On Foot - All",
+      "name": "Default Movement Speed Decrease",
+      "kind": "button",
+      "default": [
+        "mo1_mwheel_down"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/downedRevivalRequest",
+      "category": "On Foot - All",
+      "name": "Request Rescue (while Incapacitated)",
+      "kind": "button",
+      "default": [
+        "kb1_m"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/toggle_flashlight",
+      "category": "On Foot - All",
+      "name": "Flashlight (Toggle)",
+      "kind": "button",
+      "default": [
+        "kb1_t"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/toggleEquipHelmet",
+      "category": "On Foot - All",
+      "name": "Toggle Equip Helmet",
+      "kind": "button",
+      "default": [
+        "kb1_ralt+h"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/toggleAttachHelmet",
+      "category": "On Foot - All",
+      "name": "Helmet (Equip)",
+      "kind": "button",
+      "default": [
+        "kb1_lalt+h"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/toggleHelmetState",
+      "category": "On Foot - All",
+      "name": "Default Movement Speed Increase (toggleHelmetState)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player/visor_wipe",
+      "category": "On Foot - All",
+      "name": "Wipe Helmet Visor",
+      "kind": "button",
+      "default": [
+        "kb1_lalt+x"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/thirdperson",
+      "category": "On Foot - All",
+      "name": "Third Person View (Toggle)",
+      "kind": "button",
+      "default": [
+        "kb1_f4"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/free_thirdperson_camera",
+      "category": "On Foot - All",
+      "name": "Free View Camera (Hold)",
+      "kind": "button",
+      "default": [
+        "kb1_z"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/zoom_out",
+      "category": "On Foot - All",
+      "name": "Zoom Out",
+      "kind": "button",
+      "default": [
+        "mo1_mwheel_down"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/zoom_in",
+      "category": "On Foot - All",
+      "name": "Zoom In",
+      "kind": "button",
+      "default": [
+        "mo1_mwheel_up"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/mobiglas",
+      "category": "On Foot - All",
+      "name": "mobiGlas (Toggle)",
+      "kind": "button",
+      "default": [
+        "kb1_f1"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/ship_recall",
+      "category": "On Foot - All",
+      "name": "Recall Last Vehicle",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player/pl_hud_open_scoreboard",
+      "category": "On Foot - All",
+      "name": "Scoreboard",
+      "kind": "button",
+      "default": [
+        "kb1_f1"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/dismiss_corpse_marker",
+      "category": "On Foot - All",
+      "name": "Dismiss Corpse Marker",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player/consume",
+      "category": "On Foot - All",
+      "name": "Firearm - Attack (consume)",
+      "kind": "button",
+      "default": [
+        "mo1_mouse1"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/port_modification_select",
+      "category": "On Foot - All",
+      "name": "Port Modification Interact",
+      "kind": "button",
+      "default": [
+        "mo1_mouse1"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/v_starmap",
+      "category": "On Foot - All",
+      "name": "Map",
+      "kind": "button",
+      "default": [
+        "kb1_f2"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player/force_respawn",
+      "category": "On Foot - All",
+      "name": "Force Re-spawn (E.V.A. / On Foot)",
+      "kind": "button",
+      "default": [
+        "kb1_backspace"
+      ],
+      "invert": null
+    },
+    {
+      "id": "prone/prone_rollleft",
+      "category": "On Foot - All",
+      "name": "Roll Left (while Prone)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "prone/prone_rollright",
+      "category": "On Foot - All",
+      "name": "Roll Right (while Prone)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "tractor_beam/tractor_beam_increase_distance",
+      "category": "On Foot - All",
+      "name": "Tractor Beam - Increase Distance",
+      "kind": "button",
+      "default": [
+        "js1_button3",
+        "mo1_mwheel_up"
+      ],
+      "invert": null
+    },
+    {
+      "id": "tractor_beam/tractor_beam_decrease_distance",
+      "category": "On Foot - All",
+      "name": "Tractor Beam - Decrease Distance",
+      "kind": "button",
+      "default": [
+        "js1_button4",
+        "mo1_mwheel_down"
+      ],
+      "invert": null
+    },
+    {
+      "id": "mining/weapon_change_mining_throttle",
+      "category": "mining",
+      "name": "ui_CIFPSIncreaseMiningThrottle",
+      "kind": "button",
+      "default": [
+        "js1_button3",
+        "kb1_lalt+maxis_z"
+      ],
+      "invert": null
+    },
+    {
+      "id": "incapacitated/incapacitatedRespawn",
+      "category": "On Foot - All",
+      "name": "Regen (while Incapacitated)",
+      "kind": "button",
+      "default": [
+        "kb1_backspace"
+      ],
+      "invert": null
+    },
+    {
+      "id": "zero_gravity_eva/eva_view_yaw_left",
+      "category": "E.V.A - All",
+      "name": "View Left",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "zero_gravity_eva/eva_view_yaw_right",
+      "category": "E.V.A - All",
+      "name": "View Right",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "zero_gravity_eva/eva_view_yaw",
+      "category": "E.V.A - All",
+      "name": "View Left/Right",
+      "kind": "axis",
+      "default": [],
+      "invert": "fps_view_yaw"
+    },
+    {
+      "id": "zero_gravity_eva/eva_view_pitch_up",
+      "category": "E.V.A - All",
+      "name": "View Up",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "zero_gravity_eva/eva_view_pitch_down",
+      "category": "E.V.A - All",
+      "name": "View Down",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "zero_gravity_eva/eva_view_pitch",
+      "category": "E.V.A - All",
+      "name": "View Up/Down",
+      "kind": "axis",
+      "default": [],
+      "invert": "fps_view_pitch"
+    },
+    {
+      "id": "zero_gravity_eva/eva_roll_left",
+      "category": "E.V.A - All",
+      "name": "Roll Left",
+      "kind": "button",
+      "default": [
+        "kb1_q"
+      ],
+      "invert": null
+    },
+    {
+      "id": "zero_gravity_eva/eva_roll_right",
+      "category": "E.V.A - All",
+      "name": "Roll Right",
+      "kind": "button",
+      "default": [
+        "kb1_e"
+      ],
+      "invert": null
+    },
+    {
+      "id": "zero_gravity_eva/eva_roll",
+      "category": "E.V.A - All",
+      "name": "Roll Left/Right",
+      "kind": "axis",
+      "default": [],
+      "invert": "fps_view_roll"
+    },
+    {
+      "id": "zero_gravity_eva/eva_strafe_up",
+      "category": "E.V.A - All",
+      "name": "Strafe Up",
+      "kind": "button",
+      "default": [
+        "kb1_space"
+      ],
+      "invert": null
+    },
+    {
+      "id": "zero_gravity_eva/eva_strafe_down",
+      "category": "E.V.A - All",
+      "name": "Strafe Down",
+      "kind": "button",
+      "default": [
+        "kb1_lctrl"
+      ],
+      "invert": null
+    },
+    {
+      "id": "zero_gravity_eva/eva_strafe_vertical",
+      "category": "E.V.A - All",
+      "name": "Strafe Up/Down",
+      "kind": "axis",
+      "default": [],
+      "invert": "eva_move_strafe_vertical"
+    },
+    {
+      "id": "zero_gravity_eva/eva_strafe_left",
+      "category": "E.V.A - All",
+      "name": "Strafe Left",
+      "kind": "button",
+      "default": [
+        "kb1_a"
+      ],
+      "invert": null
+    },
+    {
+      "id": "zero_gravity_eva/eva_strafe_right",
+      "category": "E.V.A - All",
+      "name": "Strafe Right",
+      "kind": "button",
+      "default": [
+        "kb1_d"
+      ],
+      "invert": null
+    },
+    {
+      "id": "zero_gravity_eva/eva_strafe_lateral",
+      "category": "E.V.A - All",
+      "name": "Strafe Left/Right",
+      "kind": "axis",
+      "default": [],
+      "invert": "eva_move_strafe_lateral"
+    },
+    {
+      "id": "zero_gravity_eva/eva_strafe_forward",
+      "category": "E.V.A - All",
+      "name": "Strafe Forward",
+      "kind": "button",
+      "default": [
+        "kb1_w"
+      ],
+      "invert": null
+    },
+    {
+      "id": "zero_gravity_eva/eva_strafe_back",
+      "category": "E.V.A - All",
+      "name": "Strafe Backward",
+      "kind": "button",
+      "default": [
+        "kb1_s"
+      ],
+      "invert": null
+    },
+    {
+      "id": "zero_gravity_eva/eva_strafe_longitudinal",
+      "category": "E.V.A - All",
+      "name": "Strafe Forward/Backward",
+      "kind": "axis",
+      "default": [],
+      "invert": "eva_move_strafe_longitudinal"
+    },
+    {
+      "id": "zero_gravity_eva/eva_brake",
+      "category": "E.V.A - All",
+      "name": "Brake",
+      "kind": "button",
+      "default": [
+        "kb1_x"
+      ],
+      "invert": null
+    },
+    {
+      "id": "zero_gravity_eva/eva_boost",
+      "category": "E.V.A - All",
+      "name": "Boost",
+      "kind": "button",
+      "default": [
+        "kb1_lshift"
+      ],
+      "invert": null
+    },
+    {
+      "id": "zero_gravity_eva/eva_toggle_headlook_mode",
+      "category": "E.V.A - All",
+      "name": "Freelook (Hold)",
+      "kind": "button",
+      "default": [
+        "kb1_z"
+      ],
+      "invert": null
+    },
+    {
+      "id": "zero_gravity_traversal/zgt_launch",
+      "category": "E.V.A. - Zero-G Traversal",
+      "name": "Launch from Surface",
+      "kind": "button",
+      "default": [
+        "kb1_space"
+      ],
+      "invert": null
+    },
+    {
+      "id": "zero_gravity_traversal/zgt_detach",
+      "category": "E.V.A. - Zero-G Traversal",
+      "name": "Detach from Surface",
+      "kind": "button",
+      "default": [
+        "kb1_y"
+      ],
+      "invert": null
+    },
+    {
+      "id": "zero_gravity_traversal/zgt_roll_left",
+      "category": "E.V.A. - Zero-G Traversal",
+      "name": "Roll Left",
+      "kind": "button",
+      "default": [
+        "kb1_q"
+      ],
+      "invert": null
+    },
+    {
+      "id": "zero_gravity_traversal/zgt_roll_right",
+      "category": "E.V.A. - Zero-G Traversal",
+      "name": "Roll Right",
+      "kind": "button",
+      "default": [
+        "kb1_e"
+      ],
+      "invert": null
+    },
+    {
+      "id": "vehicle_general/v_horn",
+      "category": "Ground Vehicle - General",
+      "name": "Horn",
+      "kind": "button",
+      "default": [
+        "js1_button8",
+        "kb1_space"
+      ],
+      "invert": null
+    },
+    {
+      "id": "vehicle_general/v_view_cycle_fwd",
+      "category": "Ground Vehicle - General",
+      "name": "Cycle camera view",
+      "kind": "button",
+      "default": [
+        "kb1_f4"
+      ],
+      "invert": null
+    },
+    {
+      "id": "vehicle_general/v_view_zoom_in",
+      "category": "Ground Vehicle - General",
+      "name": "Zoom in (3rd person view)",
+      "kind": "button",
+      "default": [
+        "mo1_mwheel_up"
+      ],
+      "invert": null
+    },
+    {
+      "id": "vehicle_general/v_view_zoom_out",
+      "category": "Ground Vehicle - General",
+      "name": "Zoom out (3rd person view)",
+      "kind": "button",
+      "default": [
+        "mo1_mwheel_down"
+      ],
+      "invert": null
+    },
+    {
+      "id": "vehicle_general/v_view_yaw",
+      "category": "Ground Vehicle - General",
+      "name": "Look left / right",
+      "kind": "axis",
+      "default": [
+        "js1_x"
+      ],
+      "invert": "mgv_view_yaw"
+    },
+    {
+      "id": "vehicle_general/v_view_pitch",
+      "category": "Ground Vehicle - General",
+      "name": "Look up / down",
+      "kind": "axis",
+      "default": [
+        "js1_y"
+      ],
+      "invert": "mgv_view_pitch"
+    },
+    {
+      "id": "vehicle_general/v_view_freelook_mode",
+      "category": "Ground Vehicle - General",
+      "name": "Freelook (Hold)",
+      "kind": "button",
+      "default": [
+        "kb1_z"
+      ],
+      "invert": null
+    },
+    {
+      "id": "vehicle_general/mobiglas",
+      "category": "Ground Vehicle - General",
+      "name": "mobiGlas (Toggle)",
+      "kind": "button",
+      "default": [
+        "kb1_f1"
+      ],
+      "invert": null
+    },
+    {
+      "id": "vehicle_general/v_flightready",
+      "category": "Ground Vehicle - General",
+      "name": "Flight / Systems Ready",
+      "kind": "button",
+      "default": [
+        "kb1_ralt+r"
+      ],
+      "invert": null
+    },
+    {
+      "id": "vehicle_general/v_toggle_all_doors",
+      "category": "Ground Vehicle - General",
+      "name": "Open/Close Doors (Toggle)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_general/v_open_all_doors",
+      "category": "Ground Vehicle - General",
+      "name": "Open All Doors",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_general/v_close_all_doors",
+      "category": "Ground Vehicle - General",
+      "name": "Close All Doors",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_general/v_toggle_all_doorlocks",
+      "category": "Ground Vehicle - General",
+      "name": "Lock/Unlock Doors (Toggle)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_general/v_lock_all_doors",
+      "category": "Ground Vehicle - General",
+      "name": "Lock All Doors",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_general/v_unlock_all_doors",
+      "category": "Ground Vehicle - General",
+      "name": "Unlock All Doors",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_general/v_toggle_all_portlocks",
+      "category": "Ground Vehicle - General",
+      "name": "Port Lock Toggle All",
+      "kind": "button",
+      "default": [
+        "kb1_ralt+K"
+      ],
+      "invert": null
+    },
+    {
+      "id": "vehicle_general/v_lock_all_ports",
+      "category": "Ground Vehicle - General",
+      "name": "Port Lock All",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_general/v_unlock_all_ports",
+      "category": "Ground Vehicle - General",
+      "name": "Port Unlock All",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_general/v_starmap",
+      "category": "Ground Vehicle - General",
+      "name": "Map",
+      "kind": "button",
+      "default": [
+        "kb1_f2"
+      ],
+      "invert": null
+    },
+    {
+      "id": "vehicle_general/visor_wipe",
+      "category": "Ground Vehicle - General",
+      "name": "Wipe Helmet Visor",
+      "kind": "button",
+      "default": [
+        "kb1_lalt+x"
+      ],
+      "invert": null
+    },
+    {
+      "id": "vehicle_driver/v_move_forward",
+      "category": "Ground Vehicle - Movement",
+      "name": "Drive Forward",
+      "kind": "button",
+      "default": [
+        "kb1_w"
+      ],
+      "invert": null
+    },
+    {
+      "id": "vehicle_driver/v_move_back",
+      "category": "Ground Vehicle - Movement",
+      "name": "Drive Backward",
+      "kind": "button",
+      "default": [
+        "kb1_s"
+      ],
+      "invert": null
+    },
+    {
+      "id": "vehicle_driver/v_move",
+      "category": "Ground Vehicle - Movement",
+      "name": "Drive Forward / Backward",
+      "kind": "axis",
+      "default": [
+        "js1_slider1"
+      ],
+      "invert": "mgv_move"
+    },
+    {
+      "id": "vehicle_driver/v_yaw_left",
+      "category": "Ground Vehicle - Movement",
+      "name": "Turn Left",
+      "kind": "button",
+      "default": [
+        "kb1_a"
+      ],
+      "invert": null
+    },
+    {
+      "id": "vehicle_driver/v_yaw_right",
+      "category": "Ground Vehicle - Movement",
+      "name": "Turn Right",
+      "kind": "button",
+      "default": [
+        "kb1_d"
+      ],
+      "invert": null
+    },
+    {
+      "id": "vehicle_driver/v_yaw",
+      "category": "Ground Vehicle - Movement",
+      "name": "Yaw Left / Right (Axis / HOTAS)",
+      "kind": "axis",
+      "default": [
+        "js1_x"
+      ],
+      "invert": "mgv_move_yaw"
+    },
+    {
+      "id": "vehicle_driver/v_yaw_mouse",
+      "category": "Ground Vehicle - Movement",
+      "name": "Yaw Left / Right (Mouse)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_driver/v_pitch_up",
+      "category": "Ground Vehicle - Movement",
+      "name": "Ground Vehicles - Pitch Up",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_driver/v_pitch_down",
+      "category": "Ground Vehicle - Movement",
+      "name": "Ground Vehicles - Pitch Down",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_driver/v_pitch",
+      "category": "Ground Vehicle - Movement",
+      "name": "Pitch Up / Down (Axis / HOTAS)",
+      "kind": "axis",
+      "default": [
+        "js1_y"
+      ],
+      "invert": "mgv_move_pitch"
+    },
+    {
+      "id": "vehicle_driver/v_pitch_mouse",
+      "category": "Ground Vehicle - Movement",
+      "name": "Pitch Up / Down (Mouse)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_driver/v_brake",
+      "category": "Ground Vehicle - Movement",
+      "name": "Brake",
+      "kind": "button",
+      "default": [
+        "js1_button7",
+        "kb1_x"
+      ],
+      "invert": null
+    },
+    {
+      "id": "vehicle_driver/v_view_dynamic_zoom_rel",
+      "category": "Ground Vehicle - Movement",
+      "name": "Dynamic Zoom In and Out (rel.)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_driver/v_view_dynamic_zoom_rel_in",
+      "category": "Ground Vehicle - Movement",
+      "name": "Dynamic Zoom In (rel.)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_driver/v_view_dynamic_zoom_rel_out",
+      "category": "Ground Vehicle - Movement",
+      "name": "Dynamic Zoom Out (rel.)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_driver/v_view_dynamic_zoom_abs",
+      "category": "Ground Vehicle - Movement",
+      "name": "Dynamic Zoom In and Out (abs.)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_driver/v_view_dynamic_zoom_abs_toggle",
+      "category": "Ground Vehicle - Movement",
+      "name": "Dynamic Zoom Toggle (abs.)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "vehicle_driver/v_boost",
+      "category": "Ground Vehicle - Movement",
+      "name": "Boost",
+      "kind": "button",
+      "default": [
+        "js1_button8",
+        "kb1_lshift"
+      ],
+      "invert": null
+    },
+    {
+      "id": "vehicle_driver/v_lock_rotation",
+      "category": "Ground Vehicle - Movement",
+      "name": "Lock Pitch / Yaw Movement (Toggle / Hold)",
+      "kind": "button",
+      "default": [
+        "kb1_rshift"
+      ],
+      "invert": null
+    },
+    {
+      "id": "vehicle_driver/v_mgv_switch_brake_on_idle",
+      "category": "Ground Vehicle - Movement",
+      "name": "Toggle Auto Braking On Idle",
+      "kind": "button",
+      "default": [
+        "kb1_c"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spectator/spectate_next_target",
+      "category": "Electronic Access - Spectator",
+      "name": "Spectator Camera Target (Next)",
+      "kind": "button",
+      "default": [
+        "js1_button1",
+        "mo1_mouse2"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spectator/spectate_prev_target",
+      "category": "Electronic Access - Spectator",
+      "name": "Spectator Camera Target (Previous)",
+      "kind": "button",
+      "default": [
+        "js1_button2",
+        "mo1_mouse1"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spectator/spectate_toggle_lock_target",
+      "category": "Electronic Access - Spectator",
+      "name": "Spectator Camera Lock Target",
+      "kind": "button",
+      "default": [
+        "kb1_1"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spectator/spectate_zoom",
+      "category": "Electronic Access - Spectator",
+      "name": "Spectator Camera Zoom",
+      "kind": "axis",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "spectator/spectate_zoom_in",
+      "category": "Electronic Access - Spectator",
+      "name": "Spectator Camera Zoom In",
+      "kind": "button",
+      "default": [
+        "js1_hat1_up",
+        "mo1_mwheel_up"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spectator/spectate_zoom_out",
+      "category": "Electronic Access - Spectator",
+      "name": "Spectator Camera Zoom Out",
+      "kind": "button",
+      "default": [
+        "js1_hat1_down",
+        "mo1_mwheel_down"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spectator/spectate_rotateyaw_mouse",
+      "category": "Electronic Access - Spectator",
+      "name": "Spectator Camera Rotate Yaw (mouse)",
+      "kind": "axis",
+      "default": [
+        "js1_x"
+      ],
+      "invert": "fps_view_yaw"
+    },
+    {
+      "id": "spectator/spectate_rotatepitch_mouse",
+      "category": "Electronic Access - Spectator",
+      "name": "Spectator Camera Rotate Pitch (mouse)",
+      "kind": "axis",
+      "default": [
+        "js1_y"
+      ],
+      "invert": "fps_view_pitch"
+    },
+    {
+      "id": "spectator/spectate_rotateyaw",
+      "category": "Electronic Access - Spectator",
+      "name": "Spectator Camera Rotate Yaw",
+      "kind": "axis",
+      "default": [
+        "js1_x"
+      ],
+      "invert": "fps_view_yaw"
+    },
+    {
+      "id": "spectator/spectate_rotatepitch",
+      "category": "Electronic Access - Spectator",
+      "name": "Spectator Camera Rotate Pitch",
+      "kind": "axis",
+      "default": [
+        "js1_y"
+      ],
+      "invert": "fps_view_pitch"
+    },
+    {
+      "id": "spectator/spectate_toggle_hud",
+      "category": "Electronic Access - Spectator",
+      "name": "Spectator Camera HUD (Toggle)",
+      "kind": "button",
+      "default": [
+        "kb1_b"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spectator/spectate_gen_nextmode",
+      "category": "Electronic Access - Spectator",
+      "name": "Spectator Camera Mode (Next)",
+      "kind": "button",
+      "default": [
+        "kb1_f4"
+      ],
+      "invert": null
+    },
+    {
+      "id": "spectator/spectate_gen_prevmode",
+      "category": "Electronic Access - Spectator",
+      "name": "Spectator Camera Mode (Previous)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "default/respawn",
+      "category": "Social - General",
+      "name": "Re-spawn",
+      "kind": "button",
+      "default": [
+        "js1_button1",
+        "kb1_f"
+      ],
+      "invert": null
+    },
+    {
+      "id": "default/pl_exit",
+      "category": "Social - General",
+      "name": "Exit seat",
+      "kind": "button",
+      "default": [
+        "kb1_y"
+      ],
+      "invert": null
+    },
+    {
+      "id": "default/notification_accept",
+      "category": "Social - General",
+      "name": "Notifications - Accept Prompt",
+      "kind": "button",
+      "default": [
+        "kb1_lbracket"
+      ],
+      "invert": null
+    },
+    {
+      "id": "default/notification_decline",
+      "category": "Social - General",
+      "name": "Notifications - Decline Prompt",
+      "kind": "button",
+      "default": [
+        "kb1_rbracket"
+      ],
+      "invert": null
+    },
+    {
+      "id": "default/toggle_contact",
+      "category": "Social - General",
+      "name": "CommLink App (Toggle)",
+      "kind": "button",
+      "default": [
+        "kb1_f11"
+      ],
+      "invert": null
+    },
+    {
+      "id": "default/toggle_chat",
+      "category": "Social - General",
+      "name": "Chat Window (Toggle)",
+      "kind": "button",
+      "default": [
+        "kb1_f12"
+      ],
+      "invert": null
+    },
+    {
+      "id": "default/cycle_chat_lobby",
+      "category": "Social - General",
+      "name": "Cycle Chat Lobby",
+      "kind": "button",
+      "default": [
+        "kb1_tab"
+      ],
+      "invert": null
+    },
+    {
+      "id": "default/focus_on_chat_textinput",
+      "category": "Social - General",
+      "name": "Chat Window Focus",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "ui_notification/ui_notification_accept",
+      "category": "Social - Invites",
+      "name": "Accept Invite",
+      "kind": "button",
+      "default": [
+        "kb1_lbracket"
+      ],
+      "invert": null
+    },
+    {
+      "id": "ui_notification/ui_notification_decline",
+      "category": "Social - Invites",
+      "name": "Reject Invite",
+      "kind": "button",
+      "default": [
+        "kb1_rbracket"
+      ],
+      "invert": null
+    },
+    {
+      "id": "ui_notification/ui_notification_ignore",
+      "category": "Social - Invites",
+      "name": "Ignore Invite (hold)",
+      "kind": "button",
+      "default": [
+        "kb1_rbracket"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player_emotes/emote_cs_forward",
+      "category": "Social - Emotes",
+      "name": "Forward",
+      "kind": "button",
+      "default": [
+        "kb1_np_5"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player_emotes/emote_cs_left",
+      "category": "Social - Emotes",
+      "name": "Left",
+      "kind": "button",
+      "default": [
+        "kb1_np_1"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player_emotes/emote_cs_right",
+      "category": "Social - Emotes",
+      "name": "Right",
+      "kind": "button",
+      "default": [
+        "kb1_np_3"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player_emotes/emote_cs_stop",
+      "category": "Social - Emotes",
+      "name": "Stop",
+      "kind": "button",
+      "default": [
+        "kb1_np_2"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player_emotes/emote_cs_yes",
+      "category": "Social - Emotes",
+      "name": "Yes",
+      "kind": "button",
+      "default": [
+        "kb1_np_4"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player_emotes/emote_cs_no",
+      "category": "Social - Emotes",
+      "name": "No",
+      "kind": "button",
+      "default": [
+        "kb1_np_6"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player_emotes/emote_agree",
+      "category": "Social - Emotes",
+      "name": "Agree",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_emotes/emote_angry",
+      "category": "Social - Emotes",
+      "name": "Angry",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_emotes/emote_atease",
+      "category": "Social - Emotes",
+      "name": "At Ease",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_emotes/emote_attention",
+      "category": "Social - Emotes",
+      "name": "Attention",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_emotes/emote_blah",
+      "category": "Social - Emotes",
+      "name": "Blah",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_emotes/emote_bored",
+      "category": "Social - Emotes",
+      "name": "Bored",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_emotes/emote_bow",
+      "category": "Social - Emotes",
+      "name": "Bow",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_emotes/emote_burp",
+      "category": "Social - Emotes",
+      "name": "Burp",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_emotes/emote_cheer",
+      "category": "Social - Emotes",
+      "name": "Cheer",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_emotes/emote_chicken",
+      "category": "Social - Emotes",
+      "name": "Chicken",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_emotes/emote_clap",
+      "category": "Social - Emotes",
+      "name": "Clap",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_emotes/emote_come",
+      "category": "Social - Emotes",
+      "name": "Come",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_emotes/emote_cry",
+      "category": "Social - Emotes",
+      "name": "Cry",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_emotes/emote_dance",
+      "category": "Social - Emotes",
+      "name": "Dance",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_emotes/emote_disagree",
+      "category": "Social - Emotes",
+      "name": "Disagree",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_emotes/emote_failure",
+      "category": "Social - Emotes",
+      "name": "Failure",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_emotes/emote_flex",
+      "category": "Social - Emotes",
+      "name": "Flex",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_emotes/emote_flirt",
+      "category": "Social - Emotes",
+      "name": "Flirt",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_emotes/emote_gasp",
+      "category": "Social - Emotes",
+      "name": "Gasp",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_emotes/emote_gloat",
+      "category": "Social - Emotes",
+      "name": "Gloat",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_emotes/emote_greet",
+      "category": "Social - Emotes",
+      "name": "Greet",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_emotes/emote_laugh",
+      "category": "Social - Emotes",
+      "name": "Laugh",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_emotes/emote_launch",
+      "category": "Social - Emotes",
+      "name": "Confirm Launch",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_emotes/emote_point",
+      "category": "Social - Emotes",
+      "name": "Point",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_emotes/emote_rude",
+      "category": "Social - Emotes",
+      "name": "Rude",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_emotes/emote_salute",
+      "category": "Social - Emotes",
+      "name": "Salute",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_emotes/emote_sit",
+      "category": "Social - Emotes",
+      "name": "Sit",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_emotes/emote_sleep",
+      "category": "Social - Emotes",
+      "name": "Sleep",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_emotes/emote_smell",
+      "category": "Social - Emotes",
+      "name": "Smell",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_emotes/emote_taunt",
+      "category": "Social - Emotes",
+      "name": "Taunt",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_emotes/emote_threaten",
+      "category": "Social - Emotes",
+      "name": "Threaten",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_emotes/emote_wait",
+      "category": "Social - Emotes",
+      "name": "Wait",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_emotes/emote_wave",
+      "category": "Social - Emotes",
+      "name": "Wave",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_emotes/emote_whistle",
+      "category": "Social - Emotes",
+      "name": "Whistle",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_input_optical_tracking/hmd_toggle",
+      "category": "VOIP, FOIP and Head Tracking",
+      "name": "[Experimental] VR - Toggle On / Off",
+      "kind": "button",
+      "default": [
+        "kb1_np_divide"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player_input_optical_tracking/hmd_recenter",
+      "category": "VOIP, FOIP and Head Tracking",
+      "name": "[Experimental] VR - Recenter Device",
+      "kind": "button",
+      "default": [
+        "kb1_np_5"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player_input_optical_tracking/hmd_theater_mode_toggle",
+      "category": "VOIP, FOIP and Head Tracking",
+      "name": "[Experimental] VR - Toggle Theater Mode",
+      "kind": "button",
+      "default": [
+        "kb1_lalt+np_5"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player_input_optical_tracking/hmd_lens_display_toggle",
+      "category": "VOIP, FOIP and Head Tracking",
+      "name": "[Experimental] VR - Visor Toggle On / Off",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_input_optical_tracking/headtrack_enabled",
+      "category": "VOIP, FOIP and Head Tracking",
+      "name": "Enable Head Tracking (Toggle)",
+      "kind": "button",
+      "default": [
+        "kb1_np_divide"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player_input_optical_tracking/headtrack_hold",
+      "category": "VOIP, FOIP and Head Tracking",
+      "name": "Head Tracking (Hold)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_input_optical_tracking/headtrack_recenter_device",
+      "category": "VOIP, FOIP and Head Tracking",
+      "name": "Recenter Head Tracking Device (except TrackIR)",
+      "kind": "button",
+      "default": [
+        "kb1_np_5"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player_input_optical_tracking/headtrack_camera_enabled",
+      "category": "VOIP, FOIP and Head Tracking",
+      "name": "Enable / Disable Head Tracking for 3rd Person Camera (Toggle)",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_input_optical_tracking/foip_pushtotalk",
+      "category": "VOIP, FOIP and Head Tracking",
+      "name": "VOIP Push To Talk",
+      "kind": "button",
+      "default": [
+        "kb1_np_add"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player_input_optical_tracking/foip_pushtotalk_proximity",
+      "category": "VOIP, FOIP and Head Tracking",
+      "name": "VOIP Push To Talk (Proximity only)",
+      "kind": "button",
+      "default": [
+        "kb1_lalt+np_add"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player_input_optical_tracking/foip_viewownplayer",
+      "category": "VOIP, FOIP and Head Tracking",
+      "name": "FOIP Selfie Cam",
+      "kind": "button",
+      "default": [
+        "kb1_np_subtract"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player_input_optical_tracking/foip_recalibrate",
+      "category": "VOIP, FOIP and Head Tracking",
+      "name": "FOIP Recalibrate",
+      "kind": "button",
+      "default": [
+        "kb1_np_multiply"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player_input_optical_tracking/foip_cyclechannel",
+      "category": "VOIP, FOIP and Head Tracking",
+      "name": "Cycle through audio channels",
+      "kind": "button",
+      "default": [
+        "kb1_np_period"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player_choice/pc_interaction_mode",
+      "category": "Quick Keys, Interactions, and Inner Thought",
+      "name": "Interaction Mode",
+      "kind": "button",
+      "default": [
+        "js1_button6",
+        "kb1_f"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player_choice/pc_interaction_select",
+      "category": "Quick Keys, Interactions, and Inner Thought",
+      "name": "Activate Inner Thought (pc_interaction_select)",
+      "kind": "button",
+      "default": [
+        "mo1_mouse2"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player_choice/pc_select",
+      "category": "Quick Keys, Interactions, and Inner Thought",
+      "name": "Activate Inner Thought (pc_select)",
+      "kind": "button",
+      "default": [
+        "js1_button1",
+        "mo1_mouse1"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player_choice/pc_focus",
+      "category": "Quick Keys, Interactions, and Inner Thought",
+      "name": "Focus",
+      "kind": "button",
+      "default": [
+        "js1_button7",
+        "mo1_mouse3"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player_choice/pc_zoom_in",
+      "category": "Quick Keys, Interactions, and Inner Thought",
+      "name": "Interaction Mode Zoom In",
+      "kind": "button",
+      "default": [
+        "mo1_mwheel_up"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player_choice/pc_zoom_out",
+      "category": "Quick Keys, Interactions, and Inner Thought",
+      "name": "Interaction Mode Zoom Out",
+      "kind": "button",
+      "default": [
+        "mo1_mwheel_down"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player_choice/pc_screen_focus_left",
+      "category": "Quick Keys, Interactions, and Inner Thought",
+      "name": "MFD Left",
+      "kind": "button",
+      "default": [
+        "kb1_a"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player_choice/pc_screen_focus_right",
+      "category": "Quick Keys, Interactions, and Inner Thought",
+      "name": "MFD Right",
+      "kind": "button",
+      "default": [
+        "kb1_d"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player_choice/pc_screen_focus_up",
+      "category": "Quick Keys, Interactions, and Inner Thought",
+      "name": "MFD Up",
+      "kind": "button",
+      "default": [
+        "kb1_w"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player_choice/pc_screen_focus_down",
+      "category": "Quick Keys, Interactions, and Inner Thought",
+      "name": "MFD Down",
+      "kind": "button",
+      "default": [
+        "kb1_s"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player_choice/pc_personal_thought",
+      "category": "Quick Keys, Interactions, and Inner Thought",
+      "name": "Personal Inner Thought (PIT)",
+      "kind": "button",
+      "default": [
+        "kb1_lalt+f"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player_choice/pc_camera_orbit",
+      "category": "Quick Keys, Interactions, and Inner Thought",
+      "name": "Inventory Orbit Camera Mode",
+      "kind": "button",
+      "default": [
+        "mo1_mouse2"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player_choice/pc_personal_back",
+      "category": "Quick Keys, Interactions, and Inner Thought",
+      "name": "Exit",
+      "kind": "button",
+      "default": [
+        "kb1_np_0"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player_choice/pc_pit_inventory",
+      "category": "Quick Keys, Interactions, and Inner Thought",
+      "name": "Toggle Inventory (short press)",
+      "kind": "button",
+      "default": [
+        "kb1_i"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player_choice/pc_pit_looting",
+      "category": "Quick Keys, Interactions, and Inner Thought",
+      "name": "Toggle Loot Screen (hold)",
+      "kind": "button",
+      "default": [
+        "kb1_i"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player_choice/pc_pit_looting_toggle_view",
+      "category": "Quick Keys, Interactions, and Inner Thought",
+      "name": "Toggle Looting View",
+      "kind": "button",
+      "default": [
+        "kb1_tab"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player_choice/pc_pit_looting_toggle_weapon_attachments",
+      "category": "Quick Keys, Interactions, and Inner Thought",
+      "name": "Looting - Toggle Weapon Attachments",
+      "kind": "button",
+      "default": [
+        "kb1_q"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player_choice/pc_pit_item_drop",
+      "category": "Quick Keys, Interactions, and Inner Thought",
+      "name": "Drop Item",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_choice/pc_pit_empty_backpack",
+      "category": "Quick Keys, Interactions, and Inner Thought",
+      "name": "Store All Commodities",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_choice/pc_pit_player_actions",
+      "category": "Quick Keys, Interactions, and Inner Thought",
+      "name": "Player Actions - PIT Category",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_choice/pc_pit_emotes",
+      "category": "Quick Keys, Interactions, and Inner Thought",
+      "name": "Emotes - PIT Category",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_choice/pc_pit_ship_systems",
+      "category": "Quick Keys, Interactions, and Inner Thought",
+      "name": "Ship Systems - PIT Category",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_choice/pc_pit_flight_systems",
+      "category": "Quick Keys, Interactions, and Inner Thought",
+      "name": "Flight Systems - PIT Category",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_choice/pc_pit_vehicle_actions",
+      "category": "Quick Keys, Interactions, and Inner Thought",
+      "name": "Vehicle Actions - PIT Category",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_choice/pc_pit_weapons_systems",
+      "category": "Quick Keys, Interactions, and Inner Thought",
+      "name": "Weapon Systems - PIT Category",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_choice/pc_pit_remote_turrets",
+      "category": "Quick Keys, Interactions, and Inner Thought",
+      "name": "Remote Turret - PIT Category",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_choice/pc_pit_item_actions",
+      "category": "Quick Keys, Interactions, and Inner Thought",
+      "name": "Item Actions - PIT Category",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_choice/pc_pit_weapon_selection",
+      "category": "Quick Keys, Interactions, and Inner Thought",
+      "name": "Weapon Selection - PIT Category",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_choice/pc_pit_mobiglas_actions",
+      "category": "Quick Keys, Interactions, and Inner Thought",
+      "name": "Mobiglas Actions - PIT Category",
+      "kind": "button",
+      "default": [],
+      "invert": null
+    },
+    {
+      "id": "player_choice/pc_pit_miningmode_actions",
+      "category": "Quick Keys, Interactions, and Inner Thought",
+      "name": "Mining Mode Actions - PIT Category",
+      "kind": "button",
+      "default": [
+        "kb1_lalt+m"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player_choice/pc_qs_weapons_pit_primary",
+      "category": "Quick Keys, Interactions, and Inner Thought",
+      "name": "Weapon Select Radial Menu (pc_qs_weapons_pit_primary)",
+      "kind": "button",
+      "default": [
+        "kb1_1"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player_choice/pc_qs_weapons_pit_secondary",
+      "category": "Quick Keys, Interactions, and Inner Thought",
+      "name": "Weapon Select Radial Menu (pc_qs_weapons_pit_secondary)",
+      "kind": "button",
+      "default": [
+        "kb1_2"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player_choice/pc_qs_weapons_pit_sidearm",
+      "category": "Quick Keys, Interactions, and Inner Thought",
+      "name": "Weapon Select Radial Menu (pc_qs_weapons_pit_sidearm)",
+      "kind": "button",
+      "default": [
+        "kb1_3"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player_choice/pc_qs_grenades",
+      "category": "Quick Keys, Interactions, and Inner Thought",
+      "name": "Throwable Select Radial Menu",
+      "kind": "button",
+      "default": [
+        "kb1_g"
+      ],
+      "invert": null
+    },
+    {
+      "id": "player_choice/pc_qs_consumables",
+      "category": "Quick Keys, Interactions, and Inner Thought",
+      "name": "Consumable Select Radial Menu",
+      "kind": "button",
+      "default": [
+        "kb1_4"
+      ],
+      "invert": null
+    },
+    {
+      "id": "view_director_mode/view_enable_camview_mode",
+      "category": "Camera - Advanced Camera Controls",
+      "name": "Advanced Camera Controls Modifier (Hold) (view_enable_camview_mode)",
+      "kind": "button",
+      "default": [
+        "kb1_f4"
+      ],
+      "invert": null
+    },
+    {
+      "id": "view_director_mode/view_switch_to_alternative",
+      "category": "Camera - Advanced Camera Controls",
+      "name": "Advanced Camera Controls Modifier (Hold) (view_switch_to_alternative)",
+      "kind": "button",
+      "default": [
+        "kb1_z"
+      ],
+      "invert": null
+    },
+    {
+      "id": "view_director_mode/view_save_view_1",
+      "category": "Camera - Advanced Camera Controls",
+      "name": "Save View 1",
+      "kind": "button",
+      "default": [
+        "kb1_np_1"
+      ],
+      "invert": null
+    },
+    {
+      "id": "view_director_mode/view_save_view_2",
+      "category": "Camera - Advanced Camera Controls",
+      "name": "Save View 2",
+      "kind": "button",
+      "default": [
+        "kb1_np_2"
+      ],
+      "invert": null
+    },
+    {
+      "id": "view_director_mode/view_save_view_3",
+      "category": "Camera - Advanced Camera Controls",
+      "name": "Save View 3",
+      "kind": "button",
+      "default": [
+        "kb1_np_3"
+      ],
+      "invert": null
+    },
+    {
+      "id": "view_director_mode/view_save_view_4",
+      "category": "Camera - Advanced Camera Controls",
+      "name": "Save View 4",
+      "kind": "button",
+      "default": [
+        "kb1_np_4"
+      ],
+      "invert": null
+    },
+    {
+      "id": "view_director_mode/view_save_view_5",
+      "category": "Camera - Advanced Camera Controls",
+      "name": "Save View 5",
+      "kind": "button",
+      "default": [
+        "kb1_np_5"
+      ],
+      "invert": null
+    },
+    {
+      "id": "view_director_mode/view_save_view_6",
+      "category": "Camera - Advanced Camera Controls",
+      "name": "Save View 6",
+      "kind": "button",
+      "default": [
+        "kb1_np_6"
+      ],
+      "invert": null
+    },
+    {
+      "id": "view_director_mode/view_save_view_7",
+      "category": "Camera - Advanced Camera Controls",
+      "name": "Save View 7",
+      "kind": "button",
+      "default": [
+        "kb1_np_7"
+      ],
+      "invert": null
+    },
+    {
+      "id": "view_director_mode/view_save_view_8",
+      "category": "Camera - Advanced Camera Controls",
+      "name": "Save View 8",
+      "kind": "button",
+      "default": [
+        "kb1_np_8"
+      ],
+      "invert": null
+    },
+    {
+      "id": "view_director_mode/view_save_view_9",
+      "category": "Camera - Advanced Camera Controls",
+      "name": "Save View 9",
+      "kind": "button",
+      "default": [
+        "kb1_np_9"
+      ],
+      "invert": null
+    },
+    {
+      "id": "view_director_mode/view_load_view_1",
+      "category": "Camera - Advanced Camera Controls",
+      "name": "Load View 1",
+      "kind": "button",
+      "default": [
+        "kb1_np_1"
+      ],
+      "invert": null
+    },
+    {
+      "id": "view_director_mode/view_load_view_2",
+      "category": "Camera - Advanced Camera Controls",
+      "name": "Load View 2",
+      "kind": "button",
+      "default": [
+        "kb1_np_2"
+      ],
+      "invert": null
+    },
+    {
+      "id": "view_director_mode/view_load_view_3",
+      "category": "Camera - Advanced Camera Controls",
+      "name": "Load View 3",
+      "kind": "button",
+      "default": [
+        "kb1_np_3"
+      ],
+      "invert": null
+    },
+    {
+      "id": "view_director_mode/view_load_view_4",
+      "category": "Camera - Advanced Camera Controls",
+      "name": "Load View 4",
+      "kind": "button",
+      "default": [
+        "kb1_np_4"
+      ],
+      "invert": null
+    },
+    {
+      "id": "view_director_mode/view_load_view_5",
+      "category": "Camera - Advanced Camera Controls",
+      "name": "Load View 5",
+      "kind": "button",
+      "default": [
+        "kb1_np_5"
+      ],
+      "invert": null
+    },
+    {
+      "id": "view_director_mode/view_load_view_6",
+      "category": "Camera - Advanced Camera Controls",
+      "name": "Load View 6",
+      "kind": "button",
+      "default": [
+        "kb1_np_6"
+      ],
+      "invert": null
+    },
+    {
+      "id": "view_director_mode/view_load_view_7",
+      "category": "Camera - Advanced Camera Controls",
+      "name": "Load View 7",
+      "kind": "button",
+      "default": [
+        "kb1_np_7"
+      ],
+      "invert": null
+    },
+    {
+      "id": "view_director_mode/view_load_view_8",
+      "category": "Camera - Advanced Camera Controls",
+      "name": "Load View 8",
+      "kind": "button",
+      "default": [
+        "kb1_np_8"
+      ],
+      "invert": null
+    },
+    {
+      "id": "view_director_mode/view_load_view_9",
+      "category": "Camera - Advanced Camera Controls",
+      "name": "Load View 9",
+      "kind": "button",
+      "default": [
+        "kb1_np_9"
+      ],
+      "invert": null
+    },
+    {
+      "id": "view_director_mode/view_reset_saved",
+      "category": "Camera - Advanced Camera Controls",
+      "name": "Clear Saved View",
+      "kind": "button",
+      "default": [
+        "kb1_np_0"
+      ],
+      "invert": null
+    },
+    {
+      "id": "view_director_mode/view_move_target_X_pos",
+      "category": "Camera - Advanced Camera Controls",
+      "name": "X Offset Positive",
+      "kind": "button",
+      "default": [
+        "kb1_right"
+      ],
+      "invert": null
+    },
+    {
+      "id": "view_director_mode/view_move_target_X_neg",
+      "category": "Camera - Advanced Camera Controls",
+      "name": "X Offset Negative",
+      "kind": "button",
+      "default": [
+        "kb1_left"
+      ],
+      "invert": null
+    },
+    {
+      "id": "view_director_mode/view_move_target_Y_pos",
+      "category": "Camera - Advanced Camera Controls",
+      "name": "Y Offset Positive / Spectator Freecam Focal Point Forward",
+      "kind": "button",
+      "default": [
+        "kb1_up"
+      ],
+      "invert": null
+    },
+    {
+      "id": "view_director_mode/view_move_target_Y_neg",
+      "category": "Camera - Advanced Camera Controls",
+      "name": "Y Offset Negative / Spectator Freecam Focal Point Backward",
+      "kind": "button",
+      "default": [
+        "kb1_down"
+      ],
+      "invert": null
+    },
+    {
+      "id": "view_director_mode/view_move_target_Z_pos",
+      "category": "Camera - Advanced Camera Controls",
+      "name": "Z Offset Positive",
+      "kind": "button",
+      "default": [
+        "kb1_pgup"
+      ],
+      "invert": null
+    },
+    {
+      "id": "view_director_mode/view_move_target_Z_neg",
+      "category": "Camera - Advanced Camera Controls",
+      "name": "Z Offset Negative",
+      "kind": "button",
+      "default": [
+        "kb1_pgdn"
+      ],
+      "invert": null
+    },
+    {
+      "id": "view_director_mode/view_fov_in",
+      "category": "Camera - Advanced Camera Controls",
+      "name": "Increase FoV",
+      "kind": "button",
+      "default": [
+        "kb1_np_add"
+      ],
+      "invert": null
+    },
+    {
+      "id": "view_director_mode/view_fov_out",
+      "category": "Camera - Advanced Camera Controls",
+      "name": "Decrease FoV",
+      "kind": "button",
+      "default": [
+        "kb1_np_subtract"
+      ],
+      "invert": null
+    },
+    {
+      "id": "view_director_mode/view_fstop_in",
+      "category": "Camera - Advanced Camera Controls",
+      "name": "Increase DoF",
+      "kind": "button",
+      "default": [
+        "kb1_home"
+      ],
+      "invert": null
+    },
+    {
+      "id": "view_director_mode/view_fstop_out",
+      "category": "Camera - Advanced Camera Controls",
+      "name": "Decrease DoF",
+      "kind": "button",
+      "default": [
+        "kb1_end"
+      ],
+      "invert": null
+    },
+    {
+      "id": "view_director_mode/view_restore_defaults",
+      "category": "Camera - Advanced Camera Controls",
+      "name": "Reset Current View",
+      "kind": "button",
+      "default": [
+        "kb1_np_multiply"
+      ],
+      "invert": null
+    }
+  ]
+}

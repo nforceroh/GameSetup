@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Joystick binding layout editor</title>
+  <link rel="stylesheet" href="/editor.css">
+  <script src="/layout.js" defer></script>
+  <script src="/editor.js" defer></script>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Joystick binding layout editor</h1>
+      <p id="profile">Loading profile…</p>
+    </div>
+    <div class="actions">
+      <button id="save" type="button" disabled>Save layout</button>
+      <label class="button" for="load">Load layout</label>
+      <input id="load" type="file" accept=".json,application/json">
+      <button id="export" type="button" disabled>Export PNG</button>
+    </div>
+  </header>
+  <main>
+    <aside>
+      <h2>1. Choose a control</h2>
+      <label for="control">Control or direction</label>
+      <input id="control" list="controls" autocomplete="off" placeholder="e.g. L-A3.up" disabled>
+      <datalist id="controls"></datalist>
+      <p>Pick a control, then drag on the chart to draw its text box. You can also enter a control name manually.</p>
+      <h2>2. Adjust the box</h2>
+      <p>Click a box to select it; drag to move it or drag its bottom-right corner to resize it.</p>
+      <button id="remove" type="button" disabled>Delete selected box</button>
+      <label for="font-size">Text size</label>
+      <input id="font-size" type="number" min="10" max="60" value="24" disabled>
+      <label for="zoom">Chart zoom <span id="zoom-value">40%</span></label>
+      <input id="zoom" type="range" min="20" max="150" value="40" disabled>
+      <h2>Bindings</h2>
+      <ul id="bindings"><li>Select a control.</li></ul>
+      <div id="status" role="status" aria-live="polite">Loading…</div>
+      <p class="hint">Red boxes need more space. Save the JSON to keep your work. The original SVG is never changed.</p>
+    </aside>
+    <section class="canvas" aria-label="Joystick chart workspace">
+      <div class="canvas-scroll">
+        <svg id="chart" viewBox="0 0 3840 2160" xmlns="http://www.w3.org/2000/svg" aria-label="Joystick chart for drawing text boxes">
+          <image href="/chart.svg" x="0" y="0" width="3840" height="2160"></image>
+          <g id="boxes"></g>
+        </svg>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,57 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, sans-serif;
+  background: #101417;
+  color: #edf2f4;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: .8rem 1rem;
+  background: #1b2428;
+  border-bottom: 1px solid #42535a;
+}
+h1 { margin: 0; font-size: 1.15rem; }
+h2 { font-size: 1rem; margin: 1.2rem 0 .45rem; }
+p { margin: .4rem 0; }
+header p, .hint { color: #adc0c8; font-size: .85rem; }
+.actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+button, .button, input {
+  border: 1px solid #637d88;
+  border-radius: .3rem;
+  background: #23343b;
+  color: inherit;
+  font: inherit;
+}
+button, .button { padding: .45rem .7rem; cursor: pointer; }
+button:disabled, input:disabled { opacity: .5; cursor: default; }
+button:hover:enabled, .button:hover { background: #34505b; }
+#load { position: absolute; width: 1px; height: 1px; opacity: 0; }
+main { display: grid; grid-template-columns: 300px minmax(0, 1fr); height: calc(100vh - 75px); }
+aside { overflow: auto; padding: 1rem; border-right: 1px solid #42535a; }
+aside p, aside li { font-size: .86rem; line-height: 1.45; }
+aside label { display: block; font-size: .85rem; margin: .8rem 0 .3rem; }
+aside input { width: 100%; padding: .4rem; }
+aside input[type="range"] { padding: 0; }
+ul { padding-left: 1.2rem; }
+#status { padding: .7rem; margin-top: 1rem; background: #26363c; border-radius: .3rem; font-size: .85rem; }
+#status.error { background: #602e30; }
+.canvas { overflow: hidden; min-height: 0; background: #090b0c; }
+.canvas-scroll { overflow: auto; width: 100%; height: 100%; }
+#chart { display: block; width: 40%; min-width: 768px; height: auto; touch-action: none; user-select: none; cursor: crosshair; }
+.box-border { fill: #315a6b; fill-opacity: .22; stroke: #70d2ff; stroke-width: 4; cursor: move; }
+.selected .box-border { stroke: #ffd15a; stroke-width: 6; }
+.overflow .box-border { stroke: #ff5f5f; }
+.box-label { fill: #ffd15a; font: bold 22px sans-serif; paint-order: stroke; stroke: #101417; stroke-width: 4; pointer-events: none; }
+.preview-text { fill: #fff; font-family: sans-serif; paint-order: stroke; stroke: #101417; stroke-width: 3; pointer-events: none; }
+.handle { fill: #ffd15a; stroke: #101417; stroke-width: 2; cursor: nwse-resize; }
+@media (max-width: 700px) {
+  header { align-items: flex-start; flex-direction: column; }
+  main { display: block; height: auto; }
+  aside { border-right: 0; }
+  .canvas { height: 65vh; }
+}

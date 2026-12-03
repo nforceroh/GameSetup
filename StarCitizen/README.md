@@ -435,6 +435,56 @@ axis shaping.
 
 ## Local binding chart
 
+### Draw a custom binding layout
+
+The local [binding layout editor](binding-layout-editor/) lets you draw and
+assign text boxes on the original joystick SVG. From `StarCitizen/`, run:
+
+```bash
+python3 binding-layout-editor/app.py \
+  Jgob4.10.112720261123.xml bindings/4.10.201.48085.json
+```
+
+Open <http://127.0.0.1:8765/>. Select a control or hat direction, then drag a
+box where its actions should appear. Click a box to move it, drag its
+bottom-right corner to resize it, and use **Save layout** to download the JSON;
+**Load layout** reopens it. The editor uses the profile's `MM_SCM` bindings and
+the catalog's action descriptions, including game context.
+
+**Export PNG** downloads an image with the placed actions. Red boxes indicate
+unknown controls, overlaps, or text that doesn't fit; fix them before
+exporting. Unplaced controls, including axes and mode events, appear in a
+legend below the chart. Save your JSON before closing the editor; edits are not saved
+automatically. The source SVG and profile are never modified. The editor uses
+the Python standard library and binds only to localhost; stop it with Ctrl+C.
+
+### Generate a PNG from a Gobloon profile
+
+The chart generator reads the profile's embedded Star Citizen game bindings and
+the matching action catalog, then writes an `MM_SCM`-mode PNG. It requires
+Python 3.14 or newer and `rsvg-convert` (provided by librsvg); no third-party
+Python packages are needed.
+
+```bash
+python3 bindings/render_binding_chart.py \
+  Jgob4.10.112720261123.xml bindings/4.10.201.48085.json \
+  -o binding-chart.png
+```
+
+Run this example from `StarCitizen/`. Without `-o`, the output is
+`binding-chart.png` in the current working directory. Existing output files are
+overwritten. The catalog version must match the profile's embedded game
+version. The SVG source is never modified.
+
+The image shows every mapped action and its game context in side panels, with
+matching numbered markers and lines connecting the panels to positions
+extracted from the existing chart.
+Only bindings active in `MM_SCM` are shown; NAV, operator and Modifier mode
+bindings are excluded. Inputs without a chart position, including axes, appear
+in the legend below the sticks. Bindings combine the profile's virtual
+joystick outputs with its embedded game bindings; game actions not bound in
+the profile are not inferred.
+
 `bindings/` contains an offline copy of the Subliminal.gg
 [VKB Gladiator NXT x2 binding chart](https://subliminal.gg/bindings/vkb-gladiator-dual/chart)
 with local overrides (`binding-local.js` / `binding-local.css` /

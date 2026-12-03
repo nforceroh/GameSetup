@@ -1,0 +1,2 @@
+# Requires Python >= 3.14 (uses the standard-library compression.zstd module).
+# No third-party packages are required.
