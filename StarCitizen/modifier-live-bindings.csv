@@ -1,0 +1,60 @@
+﻿Device,Input type,Input ID,Control,Gobloon action,Game input,Star Citizen actions
+VKBsim Gladiator NXT L,button,1,MAIN-TRIG-L.stage-1,No action,,
+VKBsim Gladiator NXT L,button,2,MAIN-TRIG-L.stage-2,No action,,
+VKBsim Gladiator NXT L,button,3,L-A2,No action,,
+VKBsim Gladiator NXT L,button,4,L-B1,No action,,
+VKBsim Gladiator NXT L,button,5,L-D1,No action,,
+VKBsim Gladiator NXT L,button,6,L-A3.up,No action,,
+VKBsim Gladiator NXT L,button,11,L-A4.up|v_inc_scan_focus_level,map-to-vjoy,js1_button36,spaceship_scanning/v_inc_scan_focus_level | spaceship_missiles/v_weapon_bombing_hud_range_increase
+VKBsim Gladiator NXT L,button,12,L-A4.right,map-to-vjoy,js1_button37,spaceship_docking/v_dock_toggle_view
+VKBsim Gladiator NXT L,button,13,L-A4.down|v_dec_scan_focus_level,map-to-vjoy,js1_button38,spaceship_scanning/v_dec_scan_focus_level | spaceship_missiles/v_weapon_bombing_hud_range_decrease
+VKBsim Gladiator NXT L,button,14,L-A4.left,map-to-vjoy,js1_button39,player_input_optical_tracking/headtrack_recenter_device
+VKBsim Gladiator NXT L,button,15,L-A4.press-in,map-to-vjoy,js1_button40,spaceship_missiles/v_weapon_bombing_hud_range_reset
+VKBsim Gladiator NXT L,button,16,L-C1.up,map-to-vjoy,js1_button51,spaceship_movement/v_ifcs_toggle_gforce_safety | turret_movement/turret_gyromode
+VKBsim Gladiator NXT L,button,17,L-C1.right,map-to-vjoy,js1_button52,spaceship_movement/v_flight_advanced_hud_toggle
+VKBsim Gladiator NXT L,button,18,L-C1.down,map-to-vjoy,js1_button53,
+VKBsim Gladiator NXT L,button,19,L-C1.left,map-to-vjoy,js1_button54,turret_movement/turret_toggle_mouse_mode
+VKBsim Gladiator NXT L,button,20,L-C1.press-in,map-to-vjoy,js1_button55,
+VKBsim Gladiator NXT L,button,21,RAPID-TRIG-L.up,No action,,
+VKBsim Gladiator NXT L,button,22,RAPID-TRIG-L.down,No action,,
+VKBsim Gladiator NXT L,button,23,L-EN1.up,No action,,
+VKBsim Gladiator NXT L,button,24,L-EN1.down,No action,,
+VKBsim Gladiator NXT L,button,25,L-SW1.up,No action,,
+VKBsim Gladiator NXT L,button,26,L-SW1.down,No action,,
+VKBsim Gladiator NXT L,button,27,L-F1,No action,,
+VKBsim Gladiator NXT L,button,28,L-F2,No action,,
+VKBsim Gladiator NXT L,button,29,L-F3,No action,,
+VKBsim Gladiator NXT L,hat,1,L-A1.up,map-to-vjoy,js1_hat2_up,spaceship_movement/v_accel_range_up
+VKBsim Gladiator NXT L,hat,1,L-A1.down,map-to-vjoy,js1_hat2_down,spaceship_movement/v_accel_range_down
+VKBsim Gladiator NXT L,hat,1,L-A1.left,map-to-vjoy,js1_hat2_left,
+VKBsim Gladiator NXT L,hat,1,L-A1.right,map-to-vjoy,js1_hat2_right,spaceship_movement/v_strafe_trim_reset_short
+VKBsim Gladiator NXT R,button,1,MAIN-TRIG-R.stage-1,No action,,
+VKBsim Gladiator NXT R,button,2,MAIN-TRIG-R.stage-2,No action,,
+VKBsim Gladiator NXT R,button,3,R-A2,No action,,
+VKBsim Gladiator NXT R,button,4,R-B1,No action,,
+VKBsim Gladiator NXT R,button,5,R-D1,map-to-vjoy,js2_button35,spaceship_target_hailing/v_target_hail | default/notification_accept | default/notification_decline | player_input_optical_tracking/foip_pushtotalk_proximity
+VKBsim Gladiator NXT R,button,6,R-A3.up,No action,,
+VKBsim Gladiator NXT R,button,7,R-A3.right,map-to-vjoy,js2_button42,spaceship_salvage/v_salvage_cycle_modifiers_right
+VKBsim Gladiator NXT R,button,8,R-A3.down,map-to-vjoy,js2_button43,spaceship_salvage/v_salvage_cycle_modifiers_structural
+VKBsim Gladiator NXT R,button,9,R-A3.left,map-to-vjoy,js2_button44,spaceship_salvage/v_salvage_cycle_modifiers_left
+VKBsim Gladiator NXT R,button,10,R-A3.press-in,map-to-vjoy,js2_button45,
+VKBsim Gladiator NXT R,button,11,R-A4.up,map-to-vjoy,js2_button36,spaceship_targeting_advanced/v_target_cycle_attacker_fwd
+VKBsim Gladiator NXT R,button,12,R-A4.right,map-to-vjoy,js2_button37,spaceship_targeting_advanced/v_target_cycle_subitem_fwd
+VKBsim Gladiator NXT R,button,13,R-A4.down,map-to-vjoy,js2_button38,spaceship_targeting_advanced/v_target_cycle_subitem_reset
+VKBsim Gladiator NXT R,button,14,R-A4.left,map-to-vjoy,js2_button39,spaceship_targeting_advanced/v_target_cycle_subitem_back
+VKBsim Gladiator NXT R,button,15,R-A4.press-in,map-to-vjoy,js2_button40,spaceship_targeting/v_target_pin_selected | spaceship_targeting/v_target_unpin_selected_hold
+VKBsim Gladiator NXT R,button,16,R-C1.up,No action,,
+VKBsim Gladiator NXT R,button,17,R-C1.right,No action,,
+VKBsim Gladiator NXT R,button,18,R-C1.down,No action,,
+VKBsim Gladiator NXT R,button,19,R-C1.left,No action,,
+VKBsim Gladiator NXT R,button,20,R-C1.press-in,No action,,
+VKBsim Gladiator NXT R,button,21,RAPID-TRIG-R.up,map-to-vjoy,js2_button56,spaceship_weapons/v_weapon_preset_emp | spaceship_weapons/v_weapon_preset_next_overflow | spaceship_weapons/v_weapon_preset_qid | spaceship_weapons/v_weapon_preset_qid_jammer | spaceship_weapons/v_weapon_preset_qid_pulse
+VKBsim Gladiator NXT R,button,22,RAPID-TRIG-R.down,map-to-vjoy,js2_button57,spaceship_weapons/v_weapon_preset_prev_overflow
+VKBsim Gladiator NXT R,button,23,R-EN1.up,No action,,
+VKBsim Gladiator NXT R,button,24,R-EN1.down,No action,,
+VKBsim Gladiator NXT R,button,25,R-SW1.up,No action,,
+VKBsim Gladiator NXT R,button,26,R-SW1.down,No action,,
+VKBsim Gladiator NXT R,button,27,R-F1,map-to-vjoy,js2_button46,seat_general/v_light_amplification_toggle
+VKBsim Gladiator NXT R,button,28,R-F2,map-to-vjoy,js2_button47,seat_general/v_eject | default/pl_exit
+VKBsim Gladiator NXT R,button,29,R-F3,map-to-vjoy,js2_button48,spaceship_general/v_toggle_all_doorlocks | spaceship_mining/v_jettison_volatile_cargo | vehicle_general/v_toggle_all_doorlocks
+VKBsim Gladiator NXT R,hat,1,R-A1,No action,,

@@ -1,6 +1,6 @@
 # Understanding the Gobloon joystick profile
 
-This guide describes [Jgob5.0.12012026-1-modifier-labels.xml](Jgob5.0.12012026-1-modifier-labels.xml).
+This guide describes [Jgob5.0.12012026-1-modifier-labels.xml](activebindings/Jgob5.0.12012026-1-modifier-labels.xml).
 It is a Joystick Gobloon profile for two VKB Gladiator sticks and Star Citizen.
 It is a snapshot: details can change when the profile is edited.
 
@@ -99,37 +99,37 @@ logical-device actions. Not every action outputs to a virtual joystick.
 `action-label` is a readable description and is not the same as the actual
 `vjoy-device-id`, `vjoy-input-type` or `vjoy-input-id`.
 
-## Worked example: left trigger in Modifier mode
+## Worked example: L-A4.up in Modifier mode
 
-Follow the left stick's first trigger stage:
+Follow the left stick's L-A4 up button:
 
-1. In `<inputs>`, find the left `device-id`, `button` input `1`, and mode
+1. In `<inputs>`, find the left `device-id`, `button` input `11`, and mode
    `Modifier`. Its `<root-action>` is
-   `099632c8-efd8-4312-bc1c-732531c20124`.
+   `3dca59bc-ce5e-4aac-9e1c-d67f012f494b`.
 2. In `<library>`, find the action with that `id`. Its type is `root`, its
-   label is `MAIN-TRIG-L.stage-1`, and its `<actions>` contains
-   `24a1d1bf-3629-4181-a8f0-52c2734ab69d`.
+   label is `L-A4.up|v_inc_scan_focus_level`, and its `<actions>` contains
+   `9a192401-76f6-4d0b-a2a8-33ff4dc632da`.
 3. Find that child UUID in the library. It is a `map-to-vjoy` action with
    `vjoy-device-id` **1**, `vjoy-input-type` **button** and `vjoy-input-id`
-   **31**.
+   **36**.
 
 ```text
-Left stick button 1 + Modifier
-  -> root 099632c8-efd8-4312-bc1c-732531c20124
-  -> map  24a1d1bf-3629-4181-a8f0-52c2734ab69d
-  -> virtual joystick 1, button 31
+Left stick button 11 + Modifier
+  -> root 3dca59bc-ce5e-4aac-9e1c-d67f012f494b
+  -> map  9a192401-76f6-4d0b-a2a8-33ff4dc632da
+  -> virtual joystick 1, button 36
 ```
 
 The same physical button in `MM_SCM` has a different root and maps to virtual
-joystick **1, button 1** instead. The profile's game-binding list associates
-that output with `spaceship_movement/v_afterburner`, among other actions in
-different game contexts. There is **no** `vjoy:1:button:31` entry in this
-profile's game-binding list, so this file alone does not establish an in-game
-action for the Modifier output. Check the actual game bindings as well.
+joystick **1, button 6** instead. The profile's game-binding list associates
+button 36 with `spaceship_missiles/v_weapon_bombing_hud_range_increase`.
+The separately checked LIVE action map also associates `js1_button36` with
+`spaceship_scanning/v_inc_scan_focus_level`. Game bindings can differ from the
+profile's recorded list, so check the actual game file as well.
 
 Similarly, the right stick's button 17 in `Modifier` has root
-`3db38a9b-2c44-4650-8fb2-fe405769e0be`, label `R-C1.right`, and maps through
-child `7302b05d-1bde-4735-a204-9f4608541342` to virtual joystick 2, button 52.
+`3db38a9b-2c44-4650-8fb2-fe405769e0be` and label `R-C1.right`. In the current
+profile that root has no child action, so it has no configured virtual output.
 
 ## Modes and the Modifier layer
 
@@ -158,10 +158,8 @@ additional field on each button. Other modes can override the same physical
 button: `OM_Industrial`, for example, has its own `L-D1` action tree, so do not
 assume the modifier switch is identical in every mode.
 
-One detail worth checking in Gobloon: the `Modifier`-mode action for `L-D1`
-names `SCM Mode` as a temporary change target, but `SCM Mode` is not listed in
-the `<modes>` section. The XML alone does not establish how Gobloon resolves
-that target.
+In the current profile, the `Modifier`-mode root for `L-D1` has no child
+action. The `MM_SCM` action described above is a separate configuration.
 
 ## Game bindings and tracing tips
 
@@ -188,3 +186,27 @@ changing an ID, action reference, mode or output can change or break a mapping.
 In the corrected profile, 53 `Modifier` button root labels were updated to
 match the corresponding physical-input labels in `MM_SCM`; existing descriptive
 labels and hat mappings were left unchanged.
+
+## Export Modifier bindings to a spreadsheet
+
+Run [modifier_bindings.py](modifier_bindings.py) with a Gobloon profile and the
+Star Citizen `actionmaps.xml` to join the profile's explicitly configured
+`Modifier` inputs to the game's explicit bindings:
+
+```bash
+python3 StarCitizen/modifier_bindings.py \
+  StarCitizen/activebindings/Jgob5.0.12012026-1-modifier-labels.xml \
+  "$HOME/Games/star-citizen/drive_c/Program Files/Roberts Space Industries/StarCitizen/LIVE/user/client/0/Profiles/default/actionmaps.xml" \
+  -o StarCitizen/modifier-live-bindings.csv
+```
+
+Open the resulting CSV in a spreadsheet application. Each hat direction has its
+own row; multiple game actions for one input are separated by ` | `. An empty
+game action means no explicit binding was found, not necessarily that the game
+has no default binding. The script uses the Gobloon profile's virtual-to-game
+device assignments and warns if the device names in the game file do not match.
+It does not calculate inherited mappings or other modes. Unsupported Modifier
+action types and missing references are reported as errors.
+
+Omit `-o` to write `<profile>_modifier_bindings.csv` next to the profile. An
+existing output CSV is overwritten.
