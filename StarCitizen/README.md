@@ -10,6 +10,9 @@ Two setups are documented here:
 - **Windows** — a native install using Joystick Gobloon for device hiding and
   virtual joysticks.
 
+For the structure of the Gobloon joystick profile, see the
+[profile guide](gobloon-profile-guide.md).
+
 ## Linux / Wine + Joystick Gobloon
 
 The Wine prefix is `$HOME/Games/star-citizen` (not part of this repo).

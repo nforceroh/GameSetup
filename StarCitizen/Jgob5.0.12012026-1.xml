@@ -5402,7 +5402,7 @@
             </actions>
             <property type="string">
                 <name>action-label</name>
-                <value>Root</value>
+                <value>L-A2</value>
             </property>
             <property type="activation-mode">
                 <name>activation-mode</name>
@@ -5914,7 +5914,7 @@
             </actions>
             <property type="string">
                 <name>action-label</name>
-                <value/>
+                <value>L-D1</value>
             </property>
             <property type="activation-mode">
                 <name>activation-mode</name>
@@ -6069,7 +6069,7 @@
             </actions>
             <property type="string">
                 <name>action-label</name>
-                <value/>
+                <value>L-A2</value>
             </property>
             <property type="activation-mode">
                 <name>activation-mode</name>
@@ -6146,7 +6146,7 @@
             </actions>
             <property type="string">
                 <name>action-label</name>
-                <value/>
+                <value>L-A2</value>
             </property>
             <property type="activation-mode">
                 <name>activation-mode</name>
@@ -6223,7 +6223,7 @@
             </actions>
             <property type="string">
                 <name>action-label</name>
-                <value/>
+                <value>L-A2</value>
             </property>
             <property type="activation-mode">
                 <name>activation-mode</name>
@@ -6484,7 +6484,7 @@
             </actions>
             <property type="string">
                 <name>action-label</name>
-                <value/>
+                <value>L-A2</value>
             </property>
             <property type="activation-mode">
                 <name>activation-mode</name>
@@ -6561,7 +6561,7 @@
             </actions>
             <property type="string">
                 <name>action-label</name>
-                <value/>
+                <value>L-A2</value>
             </property>
             <property type="activation-mode">
                 <name>activation-mode</name>
@@ -6638,7 +6638,7 @@
             </actions>
             <property type="string">
                 <name>action-label</name>
-                <value/>
+                <value>L-A2</value>
             </property>
             <property type="activation-mode">
                 <name>activation-mode</name>
