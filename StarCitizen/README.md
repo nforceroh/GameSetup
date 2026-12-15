@@ -13,6 +13,9 @@ Two setups are documented here:
 For the structure of the Gobloon joystick profile, see the
 [profile guide](gobloon-profile-guide.md).
 
+For the DIY mining & salvaging side console (industrial controller)
+design, see [`industrial-controller/`](industrial-controller/README.md).
+
 ## Linux / Wine + Joystick Gobloon
 
 The Wine prefix is `$HOME/Games/star-citizen` (not part of this repo).
