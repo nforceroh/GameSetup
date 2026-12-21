@@ -9708,7 +9708,7 @@
         <joystick id="2" axes="X Y Z Rx Ry Rz Sl0 Sl1" buttons="95" hats="4" hat-type="continuous" name="Gobloon VKBsim Gladiator NXT R"/>
     </virtual-devices>
     <game-bindings>
-        <game id="star-citizen" target="/home/sylvain/Games/star-citizen/drive_c/Program Files/Roberts Space Industries/StarCitizen/LIVE" version="4.10.201.48085">
+        <game id="star-citizen" target="/home/sylvain/Games/star-citizen/drive_c/Program Files/Roberts Space Industries/StarCitizen/LIVE" version="5.0.205.33738">
             <device output="vjoy:1" game-device="js1"/>
             <device output="vjoy:2" game-device="js2"/>
             <bind action="seat_general/v_eject" output="vjoy:2:button:47"/>

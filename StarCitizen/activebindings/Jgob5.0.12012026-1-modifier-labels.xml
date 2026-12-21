@@ -3774,15 +3774,15 @@
                 </property>
                 <property type="point2d">
                     <name>point</name>
-                    <value>-0.75,-0.6495</value>
+                    <value>-0.75,-0.5625</value>
                 </property>
                 <property type="point2d">
                     <name>point</name>
-                    <value>-0.5,-0.3536</value>
+                    <value>-0.5,-0.25</value>
                 </property>
                 <property type="point2d">
                     <name>point</name>
-                    <value>-0.25,-0.125</value>
+                    <value>-0.25,-0.0625</value>
                 </property>
                 <property type="point2d">
                     <name>point</name>
@@ -3790,15 +3790,15 @@
                 </property>
                 <property type="point2d">
                     <name>point</name>
-                    <value>0.25,0.125</value>
+                    <value>0.25,0.0625</value>
                 </property>
                 <property type="point2d">
                     <name>point</name>
-                    <value>0.5,0.3536</value>
+                    <value>0.5,0.25</value>
                 </property>
                 <property type="point2d">
                     <name>point</name>
-                    <value>0.75,0.6495</value>
+                    <value>0.75,0.5625</value>
                 </property>
                 <property type="point2d">
                     <name>point</name>
@@ -3848,15 +3848,15 @@
                 </property>
                 <property type="point2d">
                     <name>point</name>
-                    <value>-0.75,-0.6495</value>
+                    <value>-0.75,-0.5625</value>
                 </property>
                 <property type="point2d">
                     <name>point</name>
-                    <value>-0.5,-0.3536</value>
+                    <value>-0.5,-0.25</value>
                 </property>
                 <property type="point2d">
                     <name>point</name>
-                    <value>-0.25,-0.125</value>
+                    <value>-0.25,-0.0625</value>
                 </property>
                 <property type="point2d">
                     <name>point</name>
@@ -3864,15 +3864,15 @@
                 </property>
                 <property type="point2d">
                     <name>point</name>
-                    <value>0.25,0.125</value>
+                    <value>0.25,0.0625</value>
                 </property>
                 <property type="point2d">
                     <name>point</name>
-                    <value>0.5,0.3536</value>
+                    <value>0.5,0.25</value>
                 </property>
                 <property type="point2d">
                     <name>point</name>
-                    <value>0.75,0.6495</value>
+                    <value>0.75,0.5625</value>
                 </property>
                 <property type="point2d">
                     <name>point</name>
@@ -4116,39 +4116,39 @@
             <control-points>
                 <property type="point2d">
                     <name>point</name>
-                    <value>-1.0,-1.0</value>
+                    <value>-1.0,1.0</value>
                 </property>
                 <property type="point2d">
                     <name>point</name>
-                    <value>-0.75,-0.5625</value>
+                    <value>-0.75,0.5625</value>
                 </property>
                 <property type="point2d">
                     <name>point</name>
-                    <value>-0.5,-0.25</value>
+                    <value>-0.5,0.25</value>
                 </property>
                 <property type="point2d">
                     <name>point</name>
-                    <value>-0.25,-0.0625</value>
+                    <value>-0.25,0.0625</value>
                 </property>
                 <property type="point2d">
                     <name>point</name>
-                    <value>0.0,0.0</value>
+                    <value>0.0,-0.0</value>
                 </property>
                 <property type="point2d">
                     <name>point</name>
-                    <value>0.25,0.0625</value>
+                    <value>0.25,-0.0625</value>
                 </property>
                 <property type="point2d">
                     <name>point</name>
-                    <value>0.5,0.25</value>
+                    <value>0.5,-0.25</value>
                 </property>
                 <property type="point2d">
                     <name>point</name>
-                    <value>0.75,0.5625</value>
+                    <value>0.75,-0.5625</value>
                 </property>
                 <property type="point2d">
                     <name>point</name>
-                    <value>1.0,1.0</value>
+                    <value>1.0,-1.0</value>
                 </property>
             </control-points>
             <property type="string">
@@ -9108,7 +9108,7 @@
         <joystick id="2" axes="X Y Z Rx Ry Rz Sl0 Sl1" buttons="95" hats="4" hat-type="continuous" name="Gobloon VKBsim Gladiator NXT R"/>
     </virtual-devices>
     <game-bindings>
-        <game id="star-citizen" target="/home/sylvain/Games/star-citizen/drive_c/Program Files/Roberts Space Industries/StarCitizen/PTU" version="5.0.203.36261">
+        <game id="star-citizen" target="/home/sylvain/Games/star-citizen/drive_c/Program Files/Roberts Space Industries/StarCitizen/LIVE" version="5.0.205.33738">
             <device output="vjoy:1" game-device="js1"/>
             <device output="vjoy:2" game-device="js2"/>
             <bind action="seat_general/v_eject" output="vjoy:2:button:47"/>
@@ -9315,6 +9315,19 @@
             <bind action="player/thirdperson" output="vjoy:1:button:6"/>
             <bind action="spaceship_scanning/v_dec_scan_focus_level" output="vjoy:2:button:36"/>
             <bind action="spaceship_scanning/v_inc_scan_focus_level" output="vjoy:2:button:37"/>
+            <bind action="seat_general/v_close_all_doors" output="vjoy:1:button:29"/>
+            <bind action="seat_general/v_open_all_doors" output="vjoy:1:button:28"/>
+            <bind action="spaceship_scanning/v_dec_scan_focus_level" output="vjoy:2:button:29"/>
+            <bind action="spaceship_scanning/v_inc_scan_focus_level" output="vjoy:2:button:28"/>
         </game>
     </game-bindings>
+    <picture-cards>
+        <card plugin="vkb-gladiator-nxt-l" view="main" control="hat_2" side="left" y="-29"/>
+        <card plugin="vkb-gladiator-nxt-l" view="main" control="hat_1" side="left" y="95"/>
+        <card plugin="vkb-gladiator-nxt-l" view="main" control="hat" side="left" y="204"/>
+        <card plugin="vkb-gladiator-nxt-l" view="main" control="button_5" side="left" y="313"/>
+        <card plugin="vkb-gladiator-nxt-r" view="main" control="hat_1" side="right" y="98"/>
+        <card plugin="vkb-gladiator-nxt-r" view="main" control="hat" side="right" y="218"/>
+        <card plugin="vkb-gladiator-nxt-r" view="main" control="button_5" side="right" y="351"/>
+    </picture-cards>
 </profile>
