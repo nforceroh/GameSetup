@@ -9108,7 +9108,7 @@
         <joystick id="2" axes="X Y Z Rx Ry Rz Sl0 Sl1" buttons="95" hats="4" hat-type="continuous" name="Gobloon VKBsim Gladiator NXT R"/>
     </virtual-devices>
     <game-bindings>
-        <game id="star-citizen" target="/home/sylvain/Games/star-citizen/drive_c/Program Files/Roberts Space Industries/StarCitizen/LIVE" version="5.0.205.33738">
+        <game id="star-citizen" target="/home/sylvain/Games/star-citizen/drive_c/Program Files/Roberts Space Industries/StarCitizen/LIVE" version="5.0.205.51942">
             <device output="vjoy:1" game-device="js1"/>
             <device output="vjoy:2" game-device="js2"/>
             <bind action="seat_general/v_eject" output="vjoy:2:button:47"/>
@@ -9290,15 +9290,11 @@
             <bind action="view_director_mode/view_restore_defaults" output="vjoy:1:button:10"/>
             <bind action="spaceship_movement/v_master_mode_set_scm" output="vjoy:1:button:80"/>
             <bind action="spaceship_movement/v_master_mode_set_nav" output="vjoy:1:button:81"/>
-            <bind action="vehicle_general/v_open_all_doors" output="vjoy:1:button:29"/>
-            <bind action="vehicle_general/v_close_all_doors" output="vjoy:1:button:28"/>
             <bind action="spaceship_mining/v_increase_mining_throttle" output="vjoy:1:button:19"/>
             <bind action="spaceship_mining/v_decrease_mining_throttle" output="vjoy:1:button:20"/>
             <bind action="spaceship_mining/v_mining_use_consumable1" output="vjoy:1:button:41"/>
             <bind action="spaceship_mining/v_mining_use_consumable2" output="vjoy:1:button:42"/>
             <bind action="spaceship_mining/v_mining_use_consumable3" output="vjoy:1:button:43"/>
-            <bind action="spaceship_general/v_close_all_doors" output="vjoy:1:button:28"/>
-            <bind action="spaceship_general/v_open_all_doors" output="vjoy:1:button:29"/>
             <bind action="seat_general/v_operator_mode_cycle_forward" output="vjoy:1:button:3"/>
             <bind action="seat_general/v_set_flight_mode" output="vjoy:1:button:85"/>
             <bind action="seat_general/v_set_guns_mode" output="vjoy:1:button:86"/>
@@ -9315,10 +9311,13 @@
             <bind action="player/thirdperson" output="vjoy:1:button:6"/>
             <bind action="spaceship_scanning/v_dec_scan_focus_level" output="vjoy:2:button:36"/>
             <bind action="spaceship_scanning/v_inc_scan_focus_level" output="vjoy:2:button:37"/>
-            <bind action="seat_general/v_close_all_doors" output="vjoy:1:button:29"/>
-            <bind action="seat_general/v_open_all_doors" output="vjoy:1:button:28"/>
             <bind action="spaceship_scanning/v_dec_scan_focus_level" output="vjoy:2:button:29"/>
             <bind action="spaceship_scanning/v_inc_scan_focus_level" output="vjoy:2:button:28"/>
+            <bind action="spaceship_general/v_close_all_doors" output="vjoy:1:button:29"/>
+            <bind action="vehicle_general/v_close_all_doors" output="vjoy:1:button:29"/>
+            <bind action="vehicle_general/v_open_all_doors" output="vjoy:1:button:28"/>
+            <bind action="seat_general/v_close_all_doors" output="vjoy:1:button:29"/>
+            <bind action="seat_general/v_open_all_doors" output="vjoy:1:button:28"/>
         </game>
     </game-bindings>
     <picture-cards>
